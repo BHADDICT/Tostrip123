@@ -1657,18 +1657,30 @@ How can I help you today?</span>
 /* ============================================================
    EMAILJS CONFIG
 ============================================================ */
-const EMAILJS_PUBLIC_KEY         = 'YOUR_PUBLIC_KEY';
-const EMAILJS_SERVICE_ID         = 'YOUR_SERVICE_ID';
+const EMAILJS_PUBLIC_KEY         = 'f6HV0gopdt8FE-mw7';
+const EMAILJS_SERVICE_ID         = 'service_xum7qyo';
 const EMAILJS_TEMPLATE_BOOKING   = 'YOUR_BOOKING_TEMPLATE';
 const EMAILJS_TEMPLATE_CHAT      = 'YOUR_CHAT_TEMPLATE';
 const EMAILJS_TEMPLATE_WORKSHOP  = 'YOUR_WORKSHOP_TEMPLATE';
-const EMAILJS_TEMPLATE_NEWSLETTER = 'YOUR_NEWSLETTER_TEMPLATE';
+const EMAILJS_TEMPLATE_NEWSLETTER = 'template_a9e8je3';   // TosTrip "Contact Us" template, also used for newsletter sign-ups
+// Paste the Google Apps Script web-app link (ends in /exec) between the quotes to also save every subscriber into your Google Sheet.
+const NEWSLETTER_SHEET_API = 'https://script.google.com/macros/s/AKfycbxwM4-xz575zIiEq665r57hPLUMc5vtDW9MpjJ4T3EQvxjiUw1Y5dd3JMkmmBiJuwFymA/exec';
 const EMAILJS_READY = typeof emailjs !== 'undefined' && EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY';
 if (EMAILJS_READY) emailjs.init(EMAILJS_PUBLIC_KEY);
 
 function sendEmail(template, params) {
   console.log('[TosTrip] ' + template, params);
   if (!EMAILJS_READY || template.startsWith('YOUR_')) return Promise.resolve();
+  if (template === EMAILJS_TEMPLATE_NEWSLETTER) {
+    var em = params.email || '';
+    if (NEWSLETTER_SHEET_API) fetch(NEWSLETTER_SHEET_API + '?' + new URLSearchParams({ action: 'subscribe', email: em, source: params.list || params.source || 'Homepage newsletter', page: location.href }).toString(), { mode: 'no-cors', redirect: 'follow' }).catch(function(){});
+    params = {
+      user_name: 'Newsletter subscriber', user_email: em, reply_to: em,
+      request_type: 'NEW NEWSLETTER SUBSCRIBER',
+      message: 'NEW NEWSLETTER SUBSCRIBER\nEmail: ' + em + '\nList: ' + (params.list || params.source || 'Homepage newsletter') + '\nTime: ' + new Date().toString(),
+      friend_name: 'TosTrip Team', booking_date: 'N/A', duration: 'N/A', price: 'N/A', phone: 'N/A', people: 'N/A', lifestyle: 'Newsletter'
+    };
+  }
   return emailjs.send(EMAILJS_SERVICE_ID, template, params).catch(err => console.warn('EmailJS error', err));
 }
 
