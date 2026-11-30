@@ -104,6 +104,19 @@ main > .part:first-of-type { margin-top: 30px; }
 .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; }
 .toc a { background: var(--blue-light); color: var(--blue-dark); text-decoration: none; font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; }
 .toc a:hover { background: var(--blue); color: var(--white); }
+.subscribe { background: var(--blue-light); border-radius: var(--r-lg); padding: 28px 24px; margin: 36px 0 0; text-align: center; }
+.subscribe h3 { font-family: 'Playfair Display', serif; font-size: 24px; color: var(--navy); margin-bottom: 6px; }
+.subscribe p { color: var(--text-600); margin-bottom: 16px; }
+.subscribe form { display: flex; gap: 10px; max-width: 460px; margin: 0 auto; position: relative; }
+.subscribe input[type=email] { flex: 1; min-width: 0; font: inherit; padding: 13px 18px; border: 2px solid var(--border); border-radius: 100px; background: var(--white); }
+.subscribe input[type=email]:focus { outline: none; border-color: var(--blue); }
+.subscribe button { font: inherit; font-weight: 700; padding: 13px 24px; border: 0; border-radius: 100px; background: var(--blue); color: var(--white); cursor: pointer; }
+.subscribe button:hover { background: var(--blue-dark); }
+.subscribe button:disabled { opacity: .6; cursor: default; }
+.sub-msg { margin-top: 12px; font-weight: 600; min-height: 22px; }
+.sub-msg.ok { color: #0a7a4f; }
+.sub-msg.err { color: #c0262d; }
+@media (max-width: 560px) { .subscribe form { flex-direction: column; } }
 .faq { margin: 8px 0 20px; }
 .faq details { border: 1.5px solid var(--border); border-radius: var(--r-md); padding: 4px 18px; margin-bottom: 10px; background: var(--white); }
 .faq details[open] { border-color: var(--blue); background: var(--blue-light); }
@@ -384,6 +397,17 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
       <details><summary>What was the Doun Kok village workshop?</summary><p>A hands-on cooking workshop in Doun Kok village, our first TosTrip workshop. 32 people joined: 12 travelers from abroad and 20 local friends.</p></details>
     </div>
 
+    <div class="subscribe" id="subscribe">
+      <h3>Get the next story in your inbox</h3>
+      <p>New village workshops, Make 1 Give 1 updates and stories from Cambodia. No spam, unsubscribe any time.</p>
+      <form id="subForm" novalidate>
+        <input type="text" name="website" id="subHp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <input type="email" id="subEmail" placeholder="Your email address" autocomplete="email" required aria-label="Your email address">
+        <button type="submit" id="subBtn">Subscribe</button>
+      </form>
+      <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+    </div>
+
     <div class="share">
       <span>Share this story:</span>
       <a href="https://t.me/share/url?url=https://tostrip.co/newsletter-make1give1.html" target="_blank" rel="noopener">Telegram</a>
@@ -503,6 +527,43 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
   document.getElementById('tab-dk').addEventListener('click',function(){show('dk',true);});
   document.getElementById('tab-m1g1').addEventListener('click',function(){show('m1g1',true);});
   if(location.hash==='#make-1-give-1') show('m1g1',false);
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+(function(){
+  var KEY='f6HV0gopdt8FE-mw7', SVC='service_xum7qyo', TPL='template_a9e8je3';
+  // Paste the Google Apps Script web-app link (ends in /exec) between the quotes to also save every subscriber into your Google Sheet.
+  var SHEET_API='https://script.google.com/macros/s/AKfycbxwM4-xz575zIiEq665r57hPLUMc5vtDW9MpjJ4T3EQvxjiUw1Y5dd3JMkmmBiJuwFymA/exec';
+  var form=document.getElementById('subForm'), msg=document.getElementById('subMsg'), btn=document.getElementById('subBtn');
+  if(!form) return;
+  if(typeof emailjs!=='undefined') emailjs.init(KEY);
+  function say(t,c){ msg.textContent=t; msg.className='sub-msg '+c; }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(document.getElementById('subHp').value) return;
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ say('Please enter a valid email address.','err'); return; }
+    if(typeof emailjs==='undefined'){ say('Sorry, something went wrong. Please try again, or join us on Telegram.','err'); return; }
+    btn.disabled=true; btn.textContent='Subscribing...';
+    var mailP=emailjs.send(SVC,TPL,{
+      user_name:'Newsletter subscriber', user_email:email, reply_to:email,
+      request_type:'NEW NEWSLETTER SUBSCRIBER',
+      message:'NEW NEWSLETTER SUBSCRIBER\nEmail: '+email+'\nSigned up on: '+location.href+'\nTime: '+new Date().toString(),
+      friend_name:'TosTrip Team', booking_date:'N/A', duration:'N/A', price:'N/A', phone:'N/A', people:'N/A', lifestyle:'Newsletter'
+    },KEY);
+    var sheetP=SHEET_API?fetch(SHEET_API+'?'+new URLSearchParams({action:'subscribe',email:email,source:'Newsletter page',page:location.href}).toString(),{mode:'no-cors',redirect:'follow'}):Promise.reject();
+    Promise.allSettled([mailP,sheetP]).then(function(r){
+      if(r[0].status==='fulfilled'||r[1].status==='fulfilled'){
+        say('Thank you! You are on the list. We will email you the next story.','ok');
+        form.reset(); btn.textContent='Subscribed';
+      }else{
+        console.error('Subscribe failed',r);
+        say('Sorry, we could not subscribe you right now. Please try again, or join us on Telegram.','err');
+        btn.disabled=false; btn.textContent='Subscribe';
+      }
+    });
+  });
 })();
 </script>
 </body>
