@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TosTrip Newsletter – Make 1 Give 1, Days 1 &amp; 2 and Doun Kok Village</title>
-<meta name="description" content="TosTrip newsletter, November 2026: Days 1 and 2 of Make 1 Give 1, our Secret Santa pottery workshop at Veranda Pottery for PIO children, plus a look back at our first workshop in Doun Kok village.">
+<title>TosTrip Newsletter: Doun Kok Village Workshop &amp; Make 1 Give 1 Pottery in Phnom Penh</title>
+<meta name="description" content="Village workshops in Cambodia and a pottery workshop in Phnom Penh that gifts a child. See photos from our Doun Kok village workshop and Make 1 Give 1 at Veranda Pottery.">
 <link rel="canonical" href="https://tostrip.co/newsletter-make1give1.html">
 <link rel="icon" type="image/png" href="https://tostrip.co/imgg/loko.png">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="TosTrip Newsletter – Make 1 Give 1, Days 1 &amp; 2 and Doun Kok Village">
-<meta property="og:description" content="Two days of our Secret Santa pottery workshop for PIO children, and where TosTrip started in Doun Kok.">
+<meta property="og:title" content="TosTrip Newsletter: Doun Kok Village Workshop &amp; Make 1 Give 1 Pottery in Phnom Penh">
+<meta property="og:description" content="Village workshops in Cambodia and a Secret Santa pottery workshop in Phnom Penh that gifts a child.">
 <meta property="og:url" content="https://tostrip.co/newsletter-make1give1.html">
-<meta property="og:image" content="https://tostrip.co/img/m1g1-day1/group.jpg">
+<meta property="og:image" content="https://tostrip.co/dk-group-big.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -97,6 +97,38 @@ figcaption { font-size: 13px; color: var(--text-600); margin-top: 8px; text-alig
 .btn { display: inline-block; padding: 13px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; background: var(--gold); color: var(--text-900); margin: 4px; }
 .btn.ghost { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,.5); }
 
+.part { display: flex; align-items: center; gap: 14px; margin: 52px 0 6px; padding: 14px 18px; border-radius: var(--r-md); background: var(--navy); color: var(--white); }
+.part span { background: var(--gold); color: var(--text-900); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; }
+.part b { font-family: 'Playfair Display', serif; font-size: 20px; }
+main > .part:first-of-type { margin-top: 30px; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; }
+.toc a { background: var(--blue-light); color: var(--blue-dark); text-decoration: none; font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; }
+.toc a:hover { background: var(--blue); color: var(--white); }
+.faq { margin: 8px 0 20px; }
+.faq details { border: 1.5px solid var(--border); border-radius: var(--r-md); padding: 4px 18px; margin-bottom: 10px; background: var(--white); }
+.faq details[open] { border-color: var(--blue); background: var(--blue-light); }
+.faq summary { cursor: pointer; font-weight: 700; color: var(--navy); padding: 12px 0; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; float: right; color: var(--blue-dark); font-size: 20px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { margin: 0 0 14px !important; }
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; justify-content: center; margin: 30px 0 0; font-size: 14px; color: var(--text-600); }
+.share a, .share button { font: inherit; font-weight: 600; color: var(--blue-dark); background: var(--blue-light); border: 0; text-decoration: none; padding: 8px 16px; border-radius: 100px; cursor: pointer; }
+.share a:hover, .share button:hover { background: var(--blue); color: var(--white); }
+main img { cursor: zoom-in; }
+.lb { position: fixed; inset: 0; background: rgba(10,15,30,.92); display: none; align-items: center; justify-content: center; z-index: 9999; padding: 20px; cursor: zoom-out; }
+.lb.open { display: flex; }
+.lb img { max-width: 100%; max-height: 100%; width: auto; border-radius: 12px; cursor: zoom-out; }
+.tabs { display: flex; gap: 10px; position: sticky; top: 0; z-index: 50; background: var(--white); padding: 14px 0; margin: 0 -4px 6px; border-bottom: 1px solid var(--border); }
+.tab { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; font: inherit; font-weight: 700; font-size: 15px; color: var(--navy); background: var(--surface); border: 2px solid var(--border); border-radius: 100px; padding: 12px 14px; cursor: pointer; transition: all .2s; }
+.tab:hover { border-color: var(--blue); }
+.tab.on { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.burger { display: inline-flex; flex-direction: column; gap: 3px; }
+.burger i { display: block; width: 16px; height: 2px; border-radius: 2px; background: currentColor; }
+.panel[hidden] { display: none; }
+.panel > .lead { margin-top: 22px; }
+.why { margin: 20px 0; padding: 22px 24px; background: var(--gold-light); border-left: 5px solid var(--gold); border-radius: 0 var(--r-md) var(--r-md) 0; }
+.why p { margin: 0 !important; font-family: 'Playfair Display', serif; font-size: 20px; line-height: 1.5; color: var(--navy) !important; }
 .sign { text-align: center; color: var(--text-600); margin: 28px 0 32px; }
 footer { background: var(--surface); border-top: 1px solid var(--border); text-align: center; padding: 22px 24px 40px; font-size: 13px; color: var(--text-600); }
 
@@ -110,6 +142,55 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
   .grid3 img { height: 180px; }
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Village Workshops in Cambodia: Doun Kok and Make 1 Give 1",
+   "description": "Our first village workshop in Doun Kok, and Make 1 Give 1, a Secret Santa pottery workshop at Veranda Pottery in Phnom Penh that gifts a child at PIO.",
+   "image": [
+    "https://tostrip.co/dk-group-big.jpg",
+    "https://tostrip.co/img/m1g1-day1/group.jpg"
+   ],
+   "datePublished": "2026-11-30",
+   "author": {
+    "@type": "Organization",
+    "name": "TosTrip",
+    "url": "https://tostrip.co"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "TosTrip",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://tostrip.co/imgg/loko.png"
+    }
+   },
+   "mainEntityOfPage": "https://tostrip.co/newsletter-make1give1.html"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "TosTrip",
+     "item": "https://tostrip.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Newsletter",
+     "item": "https://tostrip.co/newsletter-make1give1.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<noscript><style>.panel[hidden]{display:block}.tabs{display:none}</style></noscript>
 </head>
 <body>
 
@@ -122,18 +203,90 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
 
 <article class="wrap">
 
-  <div class="hero">
-    <img src="img/m1g1-day1/group.jpg" alt="Everyone who joined Day 1 of Make 1 Give 1 at Veranda Pottery, smiling for a group photo">
+  <div class="hero" id="hero">
+    <img id="heroImg" src="dk-group-big.jpg" alt="Guests and local friends together after the Doun Kok village workshop">
     <div class="hero-text">
       <div class="eyebrow">TosTrip Newsletter · November 2026</div>
-      <h1>Make 1 Give 1: Days 1 &amp; 2</h1>
-      <p>Real friendships. Real Cambodia.</p>
+      <h1 id="heroTitle">Doun Kok Village Workshop</h1>
+      <p id="heroSub">Our first village workshop in Cambodia · Real friendships. Real Cambodia.</p>
     </div>
   </div>
 
   <main>
 
-    <p class="lead">On <strong>Wednesday 25 November</strong> and <strong>Sunday 29 November</strong>, two afternoons of <strong>Make 1 Give 1</strong>, our Secret Santa pottery workshop, filled the courtyard at <strong>Veranda Pottery</strong>. New friends shaped clay by hand, and every piece they made is on its way to a child at <strong>PIO</strong> as a Christmas gift.</p>
+    <div class="tabs" role="tablist" aria-label="Choose a story">
+      <button type="button" class="tab on" role="tab" id="tab-dk" aria-controls="panel-dk" aria-selected="true"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span> Doun Kok Village</button>
+      <button type="button" class="tab" role="tab" id="tab-m1g1" aria-controls="panel-m1g1" aria-selected="false"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span> Make 1 Give 1</button>
+    </div>
+
+    <section class="panel" id="panel-dk" role="tabpanel" aria-labelledby="tab-dk">
+    <p class="lead">Hello from the TosTrip team! <strong>Doun Kok village</strong> is where our first workshop took place: a hands-on cooking day that brought 32 travelers and local friends to the same tables. Here is how it went.</p>
+
+    <h2><span class="label">Where it started</span>Our first village workshop in Doun Kok</h2>
+    <p>TosTrip exists to make every traveler feel at home in Cambodia through local friendships. We first put that idea into practice in <strong>Doun Kok village</strong>, with a hands-on cooking workshop that put travelers and Cambodians around the same tables.</p>
+
+    <div class="stats">
+      <div class="stat"><b>32</b><span>people joined</span></div>
+      <div class="stat"><b>12</b><span>travelers from abroad</span></div>
+      <div class="stat"><b>20</b><span>local friends</span></div>
+    </div>
+
+    <p>We hoped for 20 people and hosted 32. Our guests came from Timor-Leste, South Africa, Malaysia and Singapore, and they cooked and ate alongside twenty Cambodians who came to meet them.</p>
+
+    <figure>
+      <img src="dk-group-big.jpg" alt="Guests and local friends together after the Doun Kok village workshop">
+      <figcaption>Doun Kok, our first workshop.</figcaption>
+    </figure>
+
+    <p>Doun Kok is also home to our partner <strong>Pu Seila House</strong>, and it stays a base for us.</p>
+
+    <h2><span class="label">Why Doun Kok matters</span>One grandma, one family, one culture</h2>
+    <blockquote class="why">
+      <p>If one piece of technology can help one grandma sell more <strong>num banh chok</strong>, support her family, and help preserve Khmer culture, then we know TosTrip is doing something meaningful.</p>
+    </blockquote>
+    <p>That is the idea behind everything we do in Doun Kok. Num banh chok, the Khmer rice noodle dish, is more than a meal. It is a family recipe passed down by hand. When travelers come to cook and eat it with local hosts, the income stays with the family, and the tradition stays alive.</p>
+
+    <h2><span class="label">On the day</span>Cooking together, village style</h2>
+    <p>Guests rolled up their sleeves and prepared dishes with their local hosts, then sat down to eat what they had made. The courtyard filled with the smell of food and the sound of people swapping stories across languages.</p>
+
+    <div class="grid2">
+      <img src="dk-chef-cooking.jpg" alt="A chef stirring a pot while guests watch at the Doun Kok village workshop">
+      <img src="dk-serving.jpg" alt="Guests serving food and a local chef at the Doun Kok village cooking workshop">
+    </div>
+    <p class="cap">Stirring, serving and tasting at the Doun Kok cooking workshop.</p>
+
+    <div class="grid3">
+      <img src="dk-paste.jpg" alt="Hands preparing yellow paste and dishes at the Doun Kok village workshop">
+      <img src="dk-selfie-noodles.jpg" alt="Guests and the TosTrip team with a chef, holding bowls of noodles in Doun Kok village">
+      <img src="dk-tables.jpg" alt="Guests sitting at tables during the Doun Kok village workshop">
+    </div>
+    <p class="cap">Preparing, eating and sharing a table with new friends.</p>
+
+    <figure>
+      <img src="dk-gift-chef.jpg" alt="The TosTrip team presenting a gift to the chef at the Doun Kok village workshop">
+      <figcaption>Saying thank you to our chef with a small gift.</figcaption>
+    </figure>
+
+    <p>Want to cook with locals in a Cambodian village? See our <a href="workshop.html">village workshops in Cambodia</a> or follow our Telegram channel to hear when the next one opens.</p>
+    </section>
+
+    <section class="panel" id="panel-m1g1" role="tabpanel" aria-labelledby="tab-m1g1" hidden>
+    <p class="lead">On <strong>Wednesday 25 November</strong> and <strong>Sunday 29 November</strong>, two afternoons of <strong>Make 1 Give 1</strong>, our Secret Santa <strong>pottery workshop in Phnom Penh</strong>, filled the courtyard at <strong>Veranda Pottery</strong>. Every piece made is on its way to a child at <strong>PIO</strong> as a Christmas gift.</p>
+
+    <h2><span class="label">Why we do it</span>Every child deserves a Christmas gift</h2>
+    <blockquote class="why">
+      <p>We want every child to have a Christmas gift. TosTrip wants to be a platform that creates small impact, and treats people with kindness.</p>
+    </blockquote>
+    <p>Small acts add up. When a group of strangers spends an afternoon making something with their hands, each piece becomes a gift with a person behind it. Make 1 Give 1 is how we turn a workshop into kindness, and we hope to keep doing it again and again.</p>
+
+    <h2><span class="label">How it works</span>Make 1. Give 1.: a pottery workshop that gifts a child</h2>
+    <p>Each guest shapes and paints a clay piece with Veranda's potters. We then fire it, wrap it with the maker's card, and bring it to a child at PIO before Christmas.</p>
+
+    <ol class="steps">
+      <li><strong>Make.</strong> Shape a clay piece by hand with the potters at Veranda Pottery.</li>
+      <li><strong>Give.</strong> We fire it, wrap it with your card, and deliver it to a child at PIO, the partner school we work with.</li>
+      <li><strong>Connect.</strong> You spend an afternoon making something with new people, and the gift is what you leave behind.</li>
+    </ol>
 
     <!-- DAY 1 -->
     <h2><span class="label">Day 1 · 25 November</span>An afternoon of clay</h2>
@@ -201,15 +354,6 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
     </div>
     <p class="cap">Hands in the clay, and the team's mirror selfie once the courtyard was quiet.</p>
 
-    <h2><span class="label">How it works</span>Make 1. Give 1.</h2>
-    <p>Each guest shapes and paints a clay piece with Veranda's potters. We then fire it, wrap it with the maker's card, and bring it to a child at PIO before Christmas.</p>
-
-    <ol class="steps">
-      <li><strong>Make.</strong> Shape a clay piece by hand with the potters at Veranda Pottery.</li>
-      <li><strong>Give.</strong> We fire it, wrap it with your card, and deliver it to a child at PIO, the partner school we work with.</li>
-      <li><strong>Connect.</strong> You spend an afternoon making something with new people, and the gift is what you leave behind.</li>
-    </ol>
-
     <figure>
       <img src="img/m1g1-day1/group-laugh.jpg" alt="The Day 1 group laughing together in the Veranda Pottery courtyard">
       <figcaption>The best part of the day: nobody could keep a straight face for the group photo.</figcaption>
@@ -223,36 +367,36 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
     </div>
 
     <p>A big thank you to <strong>Veranda Pottery</strong> for opening their studio and teaching us, to everyone who came on both days and made something, and to Sister Barbara, who first told us about PIO.</p>
-
-    <!-- DOUN KOK -->
-    <h2><span class="label">Where it started</span>Doun Kok village</h2>
-    <p>TosTrip exists to make every traveler feel at home in Cambodia through local friendships. We first put that idea into practice in <strong>Doun Kok village</strong>, with a hands-on cooking workshop that put travelers and Cambodians around the same tables.</p>
-
-    <div class="stats">
-      <div class="stat"><b>32</b><span>people joined</span></div>
-      <div class="stat"><b>12</b><span>travelers from abroad</span></div>
-      <div class="stat"><b>20</b><span>local friends</span></div>
-    </div>
-
-    <p>We hoped for 20 people and hosted 32. Our guests came from Timor-Leste, South Africa, Malaysia and Singapore, and they cooked and ate alongside twenty Cambodians who came to meet them.</p>
-
-    <figure>
-      <img src="dk-group-big.jpg" alt="Guests and local friends together after the Doun Kok village workshop">
-      <figcaption>Doun Kok, our first workshop.</figcaption>
-    </figure>
-
-    <p>Doun Kok is also home to our partner <strong>Pu Seila House</strong>, and it stays a base for us.</p>
+    </section>
 
     <!-- NEXT -->
-    <h2><span class="label">Coming up</span>What's next: more workshops in Cambodia</h2>
+    <h2 id="whats-next"><span class="label">Coming up</span>What's next: more workshops in Cambodia</h2>
     <p>Stay tuned, because many more <a href="workshop.html">village workshops in Cambodia</a> are on the way. On 12 December we visit PIO to bring the gifts to the children, and we will share how they were received. Before that, we travel to Sihanoukville with the Ministry of Tourism on 18–20 December.</p>
     <p>Want to be first to hear about the next Make 1 Give 1 and new workshops? Subscribe at the bottom of the <a href="index.html">TosTrip homepage</a>.</p>
 
+    <h2 id="faq"><span class="label">Good to know</span>Questions about our workshops</h2>
+    <div class="faq">
+      <details><summary>What is Make 1 Give 1?</summary><p>Make 1 Give 1 is a Secret Santa pottery workshop by TosTrip and Veranda Pottery in Phnom Penh. You shape a clay piece by hand, and it is given as a Christmas gift to a child at PIO.</p></details>
+      <details><summary>Where did the workshop take place?</summary><p>At Veranda Pottery in Tonle Bassac, Phnom Penh, on 25 and 29 November 2026.</p></details>
+      <details><summary>How much did it cost?</summary><p>The first sessions were $15 per person, which covered clay, tools, snacks and drinks, and gift wrapping.</p></details>
+      <details><summary>Where do the gifts go?</summary><p>To children at PIO, the partner school TosTrip works with. Our team visits PIO on 12 December to bring the gifts.</p></details>
+      <details><summary>Will there be another Make 1 Give 1?</summary><p>We want it to return as a recurring Community Impact Series. Join our Telegram channel to hear about the next one first.</p></details>
+      <details><summary>What was the Doun Kok village workshop?</summary><p>A hands-on cooking workshop in Doun Kok village, our first TosTrip workshop. 32 people joined: 12 travelers from abroad and 20 local friends.</p></details>
+    </div>
+
+    <div class="share">
+      <span>Share this story:</span>
+      <a href="https://t.me/share/url?url=https://tostrip.co/newsletter-make1give1.html" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https://tostrip.co/newsletter-make1give1.html" target="_blank" rel="noopener">Facebook</a>
+      <button type="button" id="copyLink">Copy link</button>
+    </div>
+
     <div class="cta">
       <h3>Come make friends with us</h3>
-      <p>See our upcoming workshops, or subscribe at the bottom of the homepage to hear about the next Make 1 Give 1 first.</p>
-      <a class="btn" href="workshop.html">See workshops</a>
+      <p>Join a hands-on workshop, meet locals and travelers, and give back. Follow our Telegram to hear about the next Make 1 Give 1 first.</p>
+      <a class="btn" href="workshop.html">Book a village workshop</a>
       <a class="btn ghost" href="index.html">Subscribe on tostrip.co</a>
+      <a class="btn ghost" href="https://t.me/+ebdfCovKBVkzNDY9" target="_blank" rel="noopener">Join our Telegram</a>
     </div>
 
     <p class="sign">With thanks,<br><strong>Masi &amp; the TosTrip team</strong></p>
@@ -264,5 +408,102 @@ footer { background: var(--surface); border-top: 1px solid var(--border); text-a
   © 2026 TosTrip · Cambodia · <a href="index.html">tostrip.co</a> · <a href="Privacy.html">Privacy</a> · <a href="Terms.html">Terms</a>
 </footer>
 
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><img alt=""></div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'), im=lb.querySelector('img');
+  document.querySelectorAll('main img').forEach(function(el){
+    el.addEventListener('click',function(){ im.src=el.currentSrc||el.src; im.alt=el.alt; lb.classList.add('open'); });
+  });
+  lb.addEventListener('click',function(){ lb.classList.remove('open'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.classList.remove('open'); });
+  var c=document.getElementById('copyLink');
+  c.addEventListener('click',function(){
+    var u=location.href;
+    (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){c.textContent='Copied!';},function(){window.prompt('Copy this link:',u);});
+  });
+})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is Make 1 Give 1?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Make 1 Give 1 is a Secret Santa pottery workshop by TosTrip and Veranda Pottery in Phnom Penh. You shape a clay piece by hand, and it is given as a Christmas gift to a child at PIO."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where did the workshop take place?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At Veranda Pottery in Tonle Bassac, Phnom Penh, on 25 and 29 November 2026."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much did it cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The first sessions were $15 per person, which covered clay, tools, snacks and drinks, and gift wrapping."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where do the gifts go?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "To children at PIO, the partner school TosTrip works with. Our team visits PIO on 12 December to bring the gifts."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will there be another Make 1 Give 1?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We want it to return as a recurring Community Impact Series. Join our Telegram channel to hear about the next one first."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What was the Doun Kok village workshop?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A hands-on cooking workshop in Doun Kok village, our first TosTrip workshop. 32 people joined: 12 travelers from abroad and 20 local friends."
+   }
+  }
+ ]
+}
+</script>
+<script>
+(function(){
+  var views={
+    dk:{img:'dk-group-big.jpg',alt:'Guests and local friends together after the Doun Kok village workshop',t:'Doun Kok Village Workshop',s:'Our first village workshop in Cambodia · Real friendships. Real Cambodia.',hash:'doun-kok'},
+    m1g1:{img:'img/m1g1-day1/group.jpg',alt:'Guests and the TosTrip team after the Make 1 Give 1 pottery workshop at Veranda Pottery',t:'Make 1 Give 1',s:'A pottery workshop in Phnom Penh that gifts a child',hash:'make-1-give-1'}
+  };
+  function show(k,scroll){
+    Object.keys(views).forEach(function(n){
+      var on=n===k;
+      document.getElementById('panel-'+(n==='dk'?'dk':'m1g1')).hidden=!on;
+      var tb=document.getElementById('tab-'+(n==='dk'?'dk':'m1g1'));
+      tb.classList.toggle('on',on); tb.setAttribute('aria-selected',on);
+    });
+    var v=views[k], im=document.getElementById('heroImg');
+    im.src=v.img; im.alt=v.alt;
+    document.getElementById('heroTitle').textContent=v.t;
+    document.getElementById('heroSub').textContent=v.s;
+    try{ history.replaceState(null,'','#'+v.hash); }catch(e){}
+    if(scroll) document.querySelector('.tabs').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.getElementById('tab-dk').addEventListener('click',function(){show('dk',true);});
+  document.getElementById('tab-m1g1').addEventListener('click',function(){show('m1g1',true);});
+  if(location.hash==='#make-1-give-1') show('m1g1',false);
+})();
+</script>
 </body>
 </html>
