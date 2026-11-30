@@ -897,22 +897,66 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
   .m1gn-inner { grid-template-columns: 1fr; gap: 24px; }
   .m1gn-media img { height: 260px; }
 }
+.m1gn-sub { display: block; font-family: 'DM Sans', sans-serif; font-size: 16px; font-weight: 600; color: var(--text-600); margin-top: 8px; line-height: 1.4; }
+.m1gn-list { list-style: none; margin: 0 0 16px; }
+.m1gn-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-600); margin-bottom: 8px; line-height: 1.5; }
+.m1gn-list i { color: var(--gold); margin-top: 4px; width: 16px; text-align: center; }
+.m1gn-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.m1gn-btn.ghost { background: transparent; color: var(--blue-dark); border: 2px solid var(--blue); }
+.m1gn-btn.ghost:hover { background: var(--blue-light); }
+.m1gn-gallery { max-width: 1100px; margin: 36px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.m1gn-gallery a { display: block; border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-md); }
+.m1gn-gallery img { height: 240px; transition: transform .4s ease; }
+.m1gn-gallery a:hover img { transform: scale(1.05); }
+.m1gn-more { max-width: 1100px; margin: 14px auto 0; text-align: center; font-size: 14px; color: var(--text-600); }
+.m1gn-more a { color: var(--blue-dark); font-weight: 700; }
+@media (max-width: 800px) { .m1gn-gallery { grid-template-columns: 1fr 1fr; } .m1gn-gallery img { height: 180px; } }
 </style>
-<section class="m1gn" id="make1give1-news">
+<section class="m1gn" id="make1give1-news" aria-labelledby="m1gnTitle">
   <div class="m1gn-inner">
-    <a href="newsletter-make1give1.html" class="m1gn-media" aria-label="Read the Make 1 Give 1 newsletter">
-      <img src="./img/m1g1-day1/group.jpg" alt="Everyone who joined Day 1 of Make 1 Give 1 at Veranda Pottery">
-      <span class="m1gn-tag"><i class="fas fa-gift"></i> Days 1 &amp; 2 · 25 &amp; 29 Nov</span>
+    <a href="newsletter-make1give1.html#make-1-give-1" class="m1gn-media" aria-label="Read the story: Make 1 Give 1 pottery workshop in Phnom Penh">
+      <img src="./img/m1g1-day1/group.jpg" alt="Guests and the TosTrip team after the Make 1 Give 1 pottery workshop at Veranda Pottery in Phnom Penh">
+      <span class="m1gn-tag"><i class="fas fa-gift"></i> Just happened · 25 &amp; 29 Nov</span>
     </a>
     <div class="m1gn-text">
       <div class="section-label" style="color:var(--gold)"><i class="fas fa-heart"></i> Community Impact Series</div>
-      <h2>Make 1. <em>Give 1.</em></h2>
-      <p>On 25 and 29 November, new friends shaped clay by hand at Veranda Pottery. Every piece becomes a Christmas gift for a child at PIO. See the photos and the story from both days in our newsletter.</p>
-      <div class="m1gn-facts"><span>Veranda Pottery</span><span>Gifts for PIO children</span><span>PIO visit 12 Dec</span></div>
-      <a href="newsletter-make1give1.html" class="m1gn-btn">Read the newsletter <i class="fas fa-arrow-right"></i></a>
+      <h2 id="m1gnTitle">Make 1. <em>Give 1.</em><span class="m1gn-sub">A pottery workshop in Phnom Penh that gifts a child</span></h2>
+      <p><strong>Shape a clay piece with your own hands. A child at PIO gets it as a Christmas gift.</strong> That is Make 1 Give 1, our Secret Santa pottery workshop at Veranda Pottery. New friends, Cambodian and international, sat around one long table and made something to give away.</p>
+      <ul class="m1gn-list">
+        <li><i class="fas fa-hands"></i> Learn hand-building with Veranda's potters, no experience needed</li>
+        <li><i class="fas fa-user-friends"></i> Meet locals and travelers while you make</li>
+        <li><i class="fas fa-gift"></i> Every piece is wrapped with your card and given to a PIO child</li>
+      </ul>
+      <div class="m1gn-facts"><span>Veranda Pottery, Phnom Penh</span><span>Gifts for PIO children</span><span>PIO visit 12 Dec</span></div>
+      <div class="m1gn-actions">
+        <a href="newsletter-make1give1.html#make-1-give-1" class="m1gn-btn">See the photos &amp; story <i class="fas fa-arrow-right"></i></a>
+        <a href="https://t.me/+ebdfCovKBVkzNDY9" class="m1gn-btn ghost" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> Hear about the next one</a>
+      </div>
     </div>
   </div>
+    <div class="m1gn-gallery">
+      <a href="newsletter-make1give1.html#make-1-give-1"><img src="./img/m1g1-gallery/smiling-friends.jpg" alt="Friends smiling while shaping clay at Make 1 Give 1" loading="lazy"></a>
+      <a href="newsletter-make1give1.html#make-1-give-1"><img src="./img/m1g1-gallery/pieces.jpg" alt="Handmade clay bowls and cups made at Make 1 Give 1, ready to be fired" loading="lazy"></a>
+      <a href="newsletter-make1give1.html#make-1-give-1"><img src="./img/m1g1-gallery/table-selfie.jpg" alt="Guests and the TosTrip team at a clay-covered table at Veranda Pottery" loading="lazy"></a>
+      <a href="newsletter-make1give1.html#make-1-give-1"><img src="./img/m1g1-gallery/clay-table.jpg" alt="Hands shaping bowls and figures on a table at Make 1 Give 1" loading="lazy"></a>
+      <a href="newsletter-make1give1.html#make-1-give-1"><img src="./img/m1g1-day2/long-table-peace.jpg" alt="Guests at the long table showing their clay pieces on Day 2" loading="lazy"></a>
+      <a href="newsletter-make1give1.html#make-1-give-1"><img src="./img/m1g1-day2/clay-frog.jpg" alt="Hands shaping clay bowls with a small clay frog on the table" loading="lazy"></a>
+    </div>
+    <p class="m1gn-more">Our first workshop was in <a href="#latest">Doun Kok village</a>. More <a href="workshop.html">village workshops in Cambodia</a> are coming. <a href="newsletter-make1give1.html#make-1-give-1">Read the full newsletter →</a></p>
 </section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Make 1 Give 1: a Secret Santa pottery workshop in Phnom Penh for PIO children",
+  "description": "Guests shaped clay by hand at Veranda Pottery on 25 and 29 November 2026. Every piece becomes a Christmas gift for a child at PIO.",
+  "image": ["https://tostrip.co/img/m1g1-day1/group.jpg", "https://tostrip.co/img/m1g1-gallery/pieces.jpg"],
+  "datePublished": "2026-11-30",
+  "author": { "@type": "Organization", "name": "TosTrip", "url": "https://tostrip.co" },
+  "publisher": { "@type": "Organization", "name": "TosTrip", "logo": { "@type": "ImageObject", "url": "https://tostrip.co/imgg/loko.png" } },
+  "mainEntityOfPage": "https://tostrip.co/newsletter-make1give1.html"
+}
+</script>
 
 
 <!-- ============================================================
@@ -1219,14 +1263,14 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
         <div class="logo" style="margin-bottom:14px"><img src="./imgg/loko.png" alt="TosTrip" style="height:36px;filter:brightness(0) invert(1);opacity:.9"></div>
         <p data-i18n="ft.desc">Cambodia's local travel platform. Authentic experiences, verified guides, and offline access — all in one place.</p>
         <p style="margin-top:12px;font-size:13px;"><a href="#latest" style="color:var(--gold);font-weight:700;">✦ New: Doun Kok Village Workshop →</a></p>
-        <p style="margin-top:8px;font-size:13px;"><a href="newsletter-make1give1.html" style="color:var(--gold);font-weight:700;">✦ Newsletter: Make 1 Give 1, Days 1 &amp; 2 →</a></p>
+        <p style="margin-top:8px;font-size:13px;"><a href="newsletter-make1give1.html#make-1-give-1" style="color:var(--gold);font-weight:700;">✦ Newsletter: Make 1 Give 1, Days 1 &amp; 2 →</a></p>
       </div>
       <div class="footer-col">
         <h4>Workshops</h4>
         <ul>
           <li><a href="#latest">Doun Kok Village ✨</a></li>
           <li><a href="#memories">Doun Kok Memories</a></li>
-          <li><a href="newsletter-make1give1.html">Newsletter: Make 1 Give 1 ✨</a></li>
+          <li><a href="newsletter-make1give1.html#make-1-give-1">Newsletter: Make 1 Give 1 ✨</a></li>
           <li><a href="workshop.html">All Workshops</a></li>
           <li><a href="workshop.html#host">Host a Workshop</a></li>
           <li><a href="workshop.html">Apply as Host</a></li>
@@ -1257,7 +1301,7 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
         <a href="#"><i class="fab fa-instagram"></i></a>
         <a href="#"><i class="fab fa-tiktok"></i></a>
         <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://t.me/+ebdfCovKBVkzNDY9" target="_blank" rel="noopener" aria-label="TosTrip Telegram channel"><i class="fab fa-telegram-plane"></i></a>
       </div>
     </div>
   </div>
