@@ -7,11 +7,18 @@
 <link rel="icon" type="image/png" href="./imgg/loko.png">
 <link rel="apple-touch-icon" href="./imgg/loko.png">
 <meta name="theme-color" content="#667eea">
-<meta name="description" content="Hands-on workshops, shows and experiences with local makers across Cambodia — pottery, cooking, culture and more.">
+<meta name="description" content="Book small-group workshops in Cambodia: Make 1 Give 1 pottery, village cooking, agarwood, vintage photobooth. Run a workshop? List it on TosTrip for just $5.">
+<link rel="canonical" href="https://tostrip.co/workshop.html">
+<meta property="og:url" content="https://tostrip.co/workshop.html">
+<meta property="og:site_name" content="TosTrip">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Workshops & Events — TosTrip Cambodia">
+<meta name="twitter:description" content="Small-group workshops with local makers in Cambodia. Hosts list for just $5.">
+<meta name="twitter:image" content="https://tostrip.co/imgg/make1give1.jpg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Workshops & Events — TosTrip Cambodia">
 <meta property="og:description" content="Learn. Make. Take it home. Small-group workshops run by the people who've done it their whole lives.">
-<meta property="og:image" content="./imgg/loko.png">
+<meta property="og:image" content="https://tostrip.co/imgg/make1give1.jpg">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5KZMFZTW"></script>
@@ -406,6 +413,19 @@ textarea.reg-in{resize:vertical;min-height:62px}
 .host-perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .host-perk{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--nak-dark);background:#fff;border:1px solid var(--nak-border);border-radius:100px;padding:6px 12px}
 .host-perk i{color:var(--nak-gold)}
+/* host: "just $5" highlight + 3-step strip */
+.host-price{display:inline-flex;align-items:center;gap:14px;margin-top:20px;background:linear-gradient(135deg,var(--nak-dark),#3a2a14);color:#fff;border-radius:16px;padding:12px 20px 12px 14px;box-shadow:0 12px 30px rgba(26,18,8,.18)}
+.host-price b{font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:var(--nak-gold-lt);background:rgba(255,255,255,.08);border-radius:12px;padding:6px 14px}
+.host-price span{font-size:13px;line-height:1.45;color:rgba(255,255,255,.85)}
+.host-price span strong{display:block;font-size:15px;color:#fff}
+.host-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 32px;padding:0;list-style:none}
+.host-steps li{background:#fff;border:1px solid var(--nak-border);border-radius:14px;padding:16px 18px;font-size:13.5px;line-height:1.55;color:rgba(26,18,8,.72);display:flex;gap:12px;align-items:flex-start}
+.host-steps li b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--nak-gold);color:#fff;display:grid;place-items:center;font-size:14px}
+.host-steps li strong{display:block;color:var(--nak-dark);font-size:14.5px;margin-bottom:2px}
+.host-fee-tag{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--green);border-radius:100px;padding:3px 10px;vertical-align:middle}
+.nav-5{margin-left:6px;font-size:10px;font-weight:700;color:#fff;background:var(--nak-gold);border-radius:100px;padding:2px 7px;vertical-align:middle}
+@media(max-width:760px){.host-steps{grid-template-columns:1fr}.host-price b{font-size:36px}}
+.host-section{scroll-margin-top:70px}
 .host-grid{display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:start}
 .host-form{background:#fff;border:1px solid var(--nak-border);border-radius:14px;box-shadow:0 20px 60px rgba(26,18,8,.08);overflow:hidden}
 .host-block{padding:24px 28px;border-bottom:1px dashed rgba(200,146,42,.35)}
@@ -773,7 +793,7 @@ a.kas-loc:hover{border-color:var(--p)}
       <li><a href="livelikelocal.html">Live Like a Local</a></li>
       <li><a href="rentafriend.html">Rent a Friend</a></li>
       <li><a href="workshop.html" class="active">Workshops</a></li>
-      <li><a href="#host">Host with Us</a></li>
+      <li><a href="#host">Host with Us<span class="nav-5">$5</span></a></li>
     </ul>
     <div style="display:flex;align-items:center;gap:10px">
       <a href="index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Back</a>
@@ -864,7 +884,7 @@ a.kas-loc:hover{border-color:var(--p)}
        The card hides itself after the event (data-ends). -->
   <div class="feat-card" id="make1give1" data-cat="craft" data-city="phnom-penh" data-price="15" data-ends="2026-11-29T17:00:00+07:00">
     <div class="fc-img">
-      <img src="./imgg/make1give1.jpg" alt="Make 1 Give 1 — a Secret Santa pottery workshop" onclick="lbOpenList([{type:'video',src:'./imgg/make1give1.mp4',poster:'./imgg/make1give1.jpg'}],'Make 1 Give 1','Make 1 Give 1 · Secret Santa Pottery at Veranda Pottery',0)" style="cursor:pointer;object-position:50% 40%">
+      <img loading="lazy" decoding="async" src="./imgg/make1give1.jpg" alt="Make 1 Give 1 — a Secret Santa pottery workshop" onclick="lbOpenList([{type:'video',src:'./imgg/make1give1.mp4',poster:'./imgg/make1give1.jpg'}],'Make 1 Give 1','Make 1 Give 1 · Secret Santa Pottery at Veranda Pottery',0)" style="cursor:pointer;object-position:50% 40%">
       <button type="button" class="fc-gallery-btn" onclick="lbOpenList([{type:'video',src:'./imgg/make1give1.mp4',poster:'./imgg/make1give1.jpg'}],'Make 1 Give 1','Make 1 Give 1 · Secret Santa Pottery at Veranda Pottery',0)"><i class="fas fa-play"></i> Watch video</button>
       <div class="fc-badges">
         <span class="ev-badge b-featured">🎁 Give back</span>
@@ -967,7 +987,7 @@ a.kas-loc:hover{border-color:var(--p)}
        (a file that isn't uploaded yet is simply skipped — see KAS_ALL in the script) -->
   <div class="feat-card" id="kaset-times" data-cat="culture" data-city="phnom-penh siem-reap kampot battambang" data-price="2">
     <div class="fc-img">
-      <img id="kasImg" onclick="kasLbOpen()" style="cursor:pointer" src="./imgg/kasettimes.jpg" alt="The red KasetTimes vintage newspaper photobooth" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 450%22%3E%3Crect width=%22400%22 height=%22450%22 fill=%22%23b3202a%22/%3E%3Ctext x=%22200%22 y=%22235%22 font-family=%22Georgia,serif%22 font-size=%2238%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EKasetTimes%3C/text%3E%3C/svg%3E'">
+      <img loading="lazy" decoding="async" id="kasImg" onclick="kasLbOpen()" style="cursor:pointer" src="./imgg/kasettimes.jpg" alt="The red KasetTimes vintage newspaper photobooth" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 450%22%3E%3Crect width=%22400%22 height=%22450%22 fill=%22%23b3202a%22/%3E%3Ctext x=%22200%22 y=%22235%22 font-family=%22Georgia,serif%22 font-size=%2238%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EKasetTimes%3C/text%3E%3C/svg%3E'">
       <video id="kasVid" class="fc-vid" muted playsinline preload="metadata" onclick="kasLbOpen()"></video>
       <span class="fc-vid-badge" id="kasVidBadge"><i class="fas fa-volume-mute"></i> Tap for sound</span>
       <button type="button" class="fc-gallery-btn" onclick="kasLbOpen()"><i class="fas fa-expand"></i> <span id="kasCount">Photos &amp; video</span></button>
@@ -1020,7 +1040,7 @@ a.kas-loc:hover{border-color:var(--p)}
        The live agarwood listing is the #gech-wood card further down. -->
   <div class="feat-card" id="oud-event" data-cat="craft" data-city="phnom-penh" data-ends="2026-10-13T22:00:00+07:00">
     <div class="fc-img">
-      <img id="oudImg" src="./img/tree1.jpg" alt="Khmer Agarwood (Oud)" onclick="lbOpen(cardIdx)">
+      <img loading="lazy" decoding="async" id="oudImg" src="./img/tree1.jpg" alt="Khmer Agarwood (Oud)" onclick="lbOpen(cardIdx)">
       <video id="oudVid" class="fc-vid" muted playsinline preload="metadata" onclick="lbOpen(cardIdx)"></video>
       <span class="fc-vid-badge" id="oudVidBadge"><i class="fas fa-volume-mute"></i> Tap for sound</span>
       <button type="button" class="fc-gallery-btn" onclick="lbOpen(cardIdx)"><i class="fas fa-expand"></i> <span class="oud-photo-count">1 photo</span></button>
@@ -1066,7 +1086,7 @@ a.kas-loc:hover{border-color:var(--p)}
        Gallery: ./img/tree1.jpg (cover) … tree12.jpg, oud-perfume.jpg, per.jpg, per2.jpg, vid.mp4, per3.MP4 — missing files are skipped -->
   <div class="feat-card" id="gech-wood" data-cat="craft" data-city="phnom-penh" data-price="0">
     <div class="fc-img">
-      <img id="gwImg" onclick="gwLbOpen()" style="cursor:pointer" src="./img/tree1.jpg" alt="Khmer agarwood (oud) by Gech Horng" onerror="this.onerror=null;this.src='./img/oud-perfume.jpg'">
+      <img loading="lazy" decoding="async" id="gwImg" onclick="gwLbOpen()" style="cursor:pointer" src="./img/tree1.jpg" alt="Khmer agarwood (oud) by Gech Horng" onerror="this.onerror=null;this.src='./img/oud-perfume.jpg'">
       <video id="gwVid" class="fc-vid" muted playsinline preload="metadata" onclick="gwLbOpen()"></video>
       <span class="fc-vid-badge" id="gwVidBadge"><i class="fas fa-volume-mute"></i> Tap for sound</span>
       <button type="button" class="fc-gallery-btn" onclick="gwLbOpen()"><i class="fas fa-expand"></i> <span id="gwCount">Photos</span></button>
@@ -1145,7 +1165,7 @@ a.kas-loc:hover{border-color:var(--p)}
       <!-- Khmer Agarwood (Oud) by Gech Horng — free, open daily 9 AM – 10 PM -->
       <div class="wk-card" data-cat="craft" data-city="phnom-penh" data-price="0">
         <div class="wk-img">
-          <img src="./img/oud-perfume.jpg" alt="Khmer agarwood oils and perfume" onerror="this.onerror=null;this.src='./img/tree1.jpg'">
+          <img loading="lazy" decoding="async" src="./img/oud-perfume.jpg" alt="Khmer agarwood oils and perfume" onerror="this.onerror=null;this.src='./img/tree1.jpg'">
           <span class="wk-cat b-craft">🌳 Craft</span>
           <span class="wk-avail av-open">Free entry</span>
         </div>
@@ -1196,7 +1216,7 @@ a.kas-loc:hover{border-color:var(--p)}
            Waitlist sign-ups are emailed to TosTrip (no payment taken). Photos: ./img/dk-chef-cooking.jpg (falls back to dk-group-water.jpg, then ./imgg/dounkok.jpg) -->
       <div class="wk-card wk-waitlist" data-cat="cooking" data-waitlist="10">
         <div class="wk-img">
-          <img src="./img/dk-chef-cooking.jpg" alt="Cooking with a village chef in Doun Kok" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='./img/dk-group-water.jpg'}else if(this.dataset.fb==1){this.dataset.fb=2;this.src='./imgg/dounkok.jpg'}else{this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 450%22%3E%3Crect width=%22400%22 height=%22450%22 fill=%22%23667eea%22/%3E%3Ctext x=%22200%22 y=%22235%22 font-family=%22Georgia,serif%22 font-size=%2236%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EDoun Kok%3C/text%3E%3C/svg%3E'}">
+          <img loading="lazy" decoding="async" src="./img/dk-chef-cooking.jpg" alt="Cooking with a village chef in Doun Kok" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='./img/dk-group-water.jpg'}else if(this.dataset.fb==1){this.dataset.fb=2;this.src='./imgg/dounkok.jpg'}else{this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 450%22%3E%3Crect width=%22400%22 height=%22450%22 fill=%22%23667eea%22/%3E%3Ctext x=%22200%22 y=%22235%22 font-family=%22Georgia,serif%22 font-size=%2236%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EDoun Kok%3C/text%3E%3C/svg%3E'}">
           <span class="wk-cat b-cooking">🍲 Cooking</span>
           <span class="wk-avail av-wait">Waitlist open</span>
         </div>
@@ -1231,7 +1251,7 @@ a.kas-loc:hover{border-color:var(--p)}
       <!-- KasetTimes — Phnom Penh, Siem Reap, Battambang, Kampot · Host: Lay Hun · Telegram 098 35 3355 · layhunloy168@gmail.com -->
       <div class="wk-card" data-cat="culture" data-city="phnom-penh siem-reap kampot battambang" data-price="2">
         <div class="wk-img">
-          <img src="./imgg/kasettimes.jpg" alt="KasetTimes vintage newspaper photobooth" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 450%22%3E%3Crect width=%22400%22 height=%22450%22 fill=%22%23b3202a%22/%3E%3Ctext x=%22200%22 y=%22235%22 font-family=%22Georgia,serif%22 font-size=%2238%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EKasetTimes%3C/text%3E%3C/svg%3E'">
+          <img loading="lazy" decoding="async" src="./imgg/kasettimes.jpg" alt="KasetTimes vintage newspaper photobooth" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 450%22%3E%3Crect width=%22400%22 height=%22450%22 fill=%22%23b3202a%22/%3E%3Ctext x=%22200%22 y=%22235%22 font-family=%22Georgia,serif%22 font-size=%2238%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EKasetTimes%3C/text%3E%3C/svg%3E'">
           <span class="wk-cat b-culture">📰 Photobooth</span>
           <span class="wk-avail av-open">$2 on TosTrip</span>
         </div>
@@ -1267,7 +1287,7 @@ a.kas-loc:hover{border-color:var(--p)}
     <!-- 0 Veranda Pottery — Phnom Penh · Host: Jinsun · Telegram 016 783 083 · verandacoffee28112025@gmail.com -->
     <div class="wk-card" data-cat="craft" data-city="phnom-penh" data-price="15">
       <div class="wk-img">
-        <img src="./imgg/pottery.jpg" alt="Pottery Workshop at Veranda Pottery">
+        <img loading="lazy" decoding="async" src="./imgg/pottery.jpg" alt="Pottery Workshop at Veranda Pottery">
         <span class="wk-cat b-craft">🏺 Craft</span>
         <span class="wk-avail av-open">Open</span>
       </div>
@@ -1301,7 +1321,7 @@ a.kas-loc:hover{border-color:var(--p)}
     <!-- 1 Mordock Ceramic -->
     <div class="wk-card" data-cat="craft" data-city="siem-reap">
       <div class="wk-img">
-        <img src="./imgg/potery.jpg" alt="Mordock Ceramic Workshop">
+        <img loading="lazy" decoding="async" src="./imgg/potery.jpg" alt="Mordock Ceramic Workshop">
         <span class="wk-cat b-craft">🧵 Craft</span>
         <span class="wk-avail av-open">Open</span>
       </div>
@@ -1346,6 +1366,7 @@ a.kas-loc:hover{border-color:var(--p)}
       </div>
       <div>
         <p class="host-lead">Run a cooking class, craft studio, farm tour or show? List it with us. Fill in the form, add your photos and date — our team reviews it, contacts you on Telegram, and publishes it on this page.</p>
+        <div class="host-price"><b>$5</b><span><strong>That's all it costs to host.</strong>One-time listing fee. No monthly charge, no setup cost.</span></div>
         <div class="host-perks">
           <span class="host-perk"><i class="fas fa-globe-asia"></i> Reach international travelers</span>
           <span class="host-perk"><i class="fas fa-ticket-alt"></i> We handle bookings</span>
@@ -1353,6 +1374,12 @@ a.kas-loc:hover{border-color:var(--p)}
         </div>
       </div>
     </div>
+
+    <ol class="host-steps">
+      <li><b>1</b><div><strong>Fill in the form</strong>Tell us about you, your workshop, date and price, and add photos.</div></li>
+      <li><b>2</b><div><strong>Pay $5 by KHQR</strong>Scan the QR and enter the transaction ID. Done in a minute.</div></li>
+      <li><b>3</b><div><strong>We publish it</strong>We check the payment, contact you on Telegram, then list it here.</div></li>
+    </ol>
 
     <div class="host-grid">
       <!-- FORM -->
@@ -1435,12 +1462,12 @@ a.kas-loc:hover{border-color:var(--p)}
           </div>
 
           <div class="host-block" id="hostPayBlock">
-            <div class="host-block-h"><span class="host-block-n">05</span><span class="host-block-t">Pay the $5 registration fee</span></div>
+            <div class="host-block-h"><span class="host-block-n">05</span><span class="host-block-t">Pay the $5 registration fee</span><span class="host-fee-tag">Only $5</span></div>
             <div class="host-pay">
               <div class="host-pay-qr">
                 <!-- ABA KHQR · KAN S. & EAM MUNY R. · fixed 5 USD
-                     Save your QR image as ./imgg/aba-khqr.png -->
-                <img src="./imgg/veranda.jpg" alt="ABA KHQR payment code — 5 USD" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                     QR image saved as ./imgg/aba-khqr-5usd.jpg -->
+                <img loading="lazy" decoding="async" src="./imgg/aba-khqr-5usd.jpg" alt="ABA KHQR payment code — 5 USD" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
                 <div class="host-pay-missing"><i class="fas fa-qrcode"></i>QR code unavailable — pay to the ABA account below</div>
                 <div class="host-pay-cap">Scan with any KHQR app</div>
                 <div class="host-pay-acct">ABA · <strong>KAN S. &amp; EAM MUNY R.</strong><br>USD acc. <strong>010 475 872</strong></div>
