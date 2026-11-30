@@ -724,6 +724,7 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
       <li><a href="rentafriend.html" onclick="openSoon(event)"><span data-i18n="nav.rent">Rent a Friend</span> <i class="fas fa-lock nav-lock"></i></a></li>
       <li><a href="workshop.html" data-i18n="nav.workshops">Workshops</a></li>
       <li><a href="workshop.html#host" data-i18n="nav.host">Host with Us</a></li>
+      <li><a href="newsletter-make1give1.html">Newsletter <span class="nav-new">NEW</span></a></li>
       <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
     </ul>
     <div style="display:flex;align-items:center;gap:10px">
@@ -870,6 +871,45 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ✦ NEWS — MAKE 1 GIVE 1, DAY 1 (full story lives in the newsletter page)
+============================================================ -->
+<style>
+.m1gn { background: var(--gold-light); padding: 80px 24px; }
+.m1gn-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+.m1gn-media { position: relative; border-radius: var(--r-xl); overflow: hidden; box-shadow: var(--shadow-lg); }
+.m1gn-media img { height: 380px; }
+.m1gn-media .m1gn-tag { position: absolute; top: 16px; left: 16px; background: var(--gold); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; padding: 6px 12px; border-radius: 100px; }
+.m1gn-text h2 { font-family: 'Playfair Display', serif; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; color: var(--navy); margin-bottom: 12px; }
+.m1gn-text h2 em { color: var(--blue-dark); }
+.m1gn-text p { color: var(--text-600); line-height: 1.7; margin-bottom: 14px; }
+.m1gn-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
+.m1gn-facts span { background: var(--white); border: 1px solid var(--border); border-radius: 100px; padding: 6px 14px; font-size: 13px; font-weight: 600; color: var(--navy); }
+.m1gn-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--blue); color: #fff; padding: 13px 26px; border-radius: 100px; font-weight: 700; transition: background .2s; }
+.m1gn-btn:hover { background: var(--blue-dark); }
+@media (max-width: 800px) {
+  .m1gn { padding: 60px 16px; }
+  .m1gn-inner { grid-template-columns: 1fr; gap: 24px; }
+  .m1gn-media img { height: 260px; }
+}
+</style>
+<section class="m1gn" id="make1give1-news">
+  <div class="m1gn-inner">
+    <a href="newsletter-make1give1.html" class="m1gn-media" aria-label="Read the Make 1 Give 1 newsletter">
+      <img src="./img/m1g1-day1/group.jpg" alt="Everyone who joined Day 1 of Make 1 Give 1 at Veranda Pottery">
+      <span class="m1gn-tag"><i class="fas fa-gift"></i> Days 1 &amp; 2 · 25 &amp; 29 Nov</span>
+    </a>
+    <div class="m1gn-text">
+      <div class="section-label" style="color:var(--gold)"><i class="fas fa-heart"></i> Community Impact Series</div>
+      <h2>Make 1. <em>Give 1.</em></h2>
+      <p>On 25 and 29 November, new friends shaped clay by hand at Veranda Pottery. Every piece becomes a Christmas gift for a child at PIO. See the photos and the story from both days in our newsletter.</p>
+      <div class="m1gn-facts"><span>Veranda Pottery</span><span>Gifts for PIO children</span><span>PIO visit 12 Dec</span></div>
+      <a href="newsletter-make1give1.html" class="m1gn-btn">Read the newsletter <i class="fas fa-arrow-right"></i></a>
     </div>
   </div>
 </section>
@@ -1179,12 +1219,14 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
         <div class="logo" style="margin-bottom:14px"><img src="./imgg/loko.png" alt="TosTrip" style="height:36px;filter:brightness(0) invert(1);opacity:.9"></div>
         <p data-i18n="ft.desc">Cambodia's local travel platform. Authentic experiences, verified guides, and offline access — all in one place.</p>
         <p style="margin-top:12px;font-size:13px;"><a href="#latest" style="color:var(--gold);font-weight:700;">✦ New: Doun Kok Village Workshop →</a></p>
+        <p style="margin-top:8px;font-size:13px;"><a href="newsletter-make1give1.html" style="color:var(--gold);font-weight:700;">✦ Newsletter: Make 1 Give 1, Days 1 &amp; 2 →</a></p>
       </div>
       <div class="footer-col">
         <h4>Workshops</h4>
         <ul>
           <li><a href="#latest">Doun Kok Village ✨</a></li>
           <li><a href="#memories">Doun Kok Memories</a></li>
+          <li><a href="newsletter-make1give1.html">Newsletter: Make 1 Give 1 ✨</a></li>
           <li><a href="workshop.html">All Workshops</a></li>
           <li><a href="workshop.html#host">Host a Workshop</a></li>
           <li><a href="workshop.html">Apply as Host</a></li>
