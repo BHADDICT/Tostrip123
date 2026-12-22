@@ -974,8 +974,8 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
   </div>
 </section>
 <style>
-.partner-tile { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 20px; display: flex; align-items: center; justify-content: center; min-height: 100px; }
-.partner-tile img { max-height: 48px; width: auto; object-fit: contain; filter: grayscale(1); opacity: .7; transition: all .2s; }
+.partner-tile { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 20px; display: flex; align-items: center; justify-content: center; min-height: 100px; min-width: 0; overflow: hidden; }
+.partner-tile img { max-height: 48px; max-width: 100%; width: auto; min-width: 0; object-fit: contain; filter: grayscale(1); opacity: .7; transition: all .2s; }
 .partner-tile:hover img { filter: none; opacity: 1; }
 
 /* ============================================================
@@ -1098,6 +1098,16 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
   .m1p-side{height:128px}
 }
 
+/* latest newsletter issue card */
+.nl-issue{display:grid;grid-template-columns:240px 1fr;max-width:720px;margin:0 auto 48px;background:var(--white);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s}
+.nl-issue:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.nl-issue img{height:100%;min-height:180px}
+.nl-issue-body{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:22px 24px;font-size:14px;line-height:1.6;color:var(--text-600)}
+.nl-issue-date{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue)}
+.nl-issue strong{font-family:'Playfair Display',serif;font-size:21px;line-height:1.25;color:var(--text-900)}
+.nl-issue em{font-style:normal;font-weight:700;color:var(--blue)}
+@media(max-width:600px){.nl-issue{grid-template-columns:1fr}.nl-issue img{height:180px}}
+
 /* chatbot follow-up suggestions */
 .bot-chips{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 2px}
 .bot-chips button{background:var(--white);border:1px solid var(--blue);color:var(--blue);border-radius:100px;padding:6px 12px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s}
@@ -1149,7 +1159,17 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
 <!-- ============================================================
      NEWSLETTER
 ============================================================ -->
-<section style="padding:80px 24px;background:var(--surface);">
+<section id="newsletter" style="padding:80px 24px;background:var(--surface);scroll-margin-top:64px;">
+  <!-- Latest issue: swap the link, photo and text when a new one is out -->
+  <a href="newsletter-make1give1.html" class="nl-issue">
+    <img src="./img/dk-group-house.jpg" alt="The TosTrip group at Doun Kok Village" loading="lazy">
+    <span class="nl-issue-body">
+      <span class="nl-issue-date">Latest issue · November 2026</span>
+      <strong>Doun Kok Village Workshop &amp; Make 1 Give 1</strong>
+      <span>Photos from our first village cooking day, and the story behind our Secret Santa pottery workshop.</span>
+      <em>Read the newsletter <i class="fas fa-arrow-right"></i></em>
+    </span>
+  </a>
   <div style="max-width:650px;margin:0 auto;text-align:center;">
     <div class="section-label" style="color:var(--gold);justify-content:center;"><i class="fas fa-envelope"></i> <span data-i18n="news.label">Stay Connected</span></div>
     <h2 style="font-family:'Playfair Display', serif;font-size:clamp(28px,3vw,40px);font-weight:700;margin-bottom:16px;line-height:1.2;">
@@ -1201,6 +1221,7 @@ body.has-cookie-bar .chatbot-container { bottom: calc(var(--cookie-h, 70px) + 16
         <h4 data-i18n="ft.company">Company</h4>
         <ul>
           <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="newsletter-make1give1.html">Newsletter</a></li>
           <li><a href="Terms.html#s8" data-i18n="ft.insurance">Insurance Policy</a></li>
           <li><a href="Privacy.html" data-i18n="ft.privacy">Privacy Policy</a></li>
           <li><a href="Terms.html" data-i18n="ft.terms">Terms of Service</a></li>
@@ -1570,8 +1591,8 @@ How can I help you today?</span>
 /* ============================================================
    EMAILJS CONFIG
 ============================================================ */
-const EMAILJS_PUBLIC_KEY         = 'YOUR_PUBLIC_KEY';
-const EMAILJS_SERVICE_ID         = 'YOUR_SERVICE_ID';
+const EMAILJS_PUBLIC_KEY         = 'SmoLQAp-ij_aoJbAd';
+const EMAILJS_SERVICE_ID         = 'service_9ogox5a';
 const EMAILJS_TEMPLATE_BOOKING   = 'YOUR_BOOKING_TEMPLATE';
 const EMAILJS_TEMPLATE_CHAT      = 'YOUR_CHAT_TEMPLATE';
 const EMAILJS_TEMPLATE_WORKSHOP  = 'YOUR_WORKSHOP_TEMPLATE';
