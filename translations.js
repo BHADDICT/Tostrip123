@@ -1,4 +1,3 @@
-
 window.TOSTRIP_LANGS = { en: 'English', fr: 'Français', km: 'ខ្មែរ', zh: '中文' };
 
 window.TOSTRIP_I18N = {
@@ -14,7 +13,7 @@ en: {
   'hero.stat3n': 'Offline', 'hero.stat3l': 'Access',
 
   'about.h2a': 'Travel Safer,', 'about.h2b': 'Travel Smarter',
-  'about.p1': 'TosTrip is a travel assistant platform that helps travelers live like a local. We connect you with verified Cambodian guides for authentic experiences — from hidden street food stalls to ancient temple stories that never made it into any guidebook.',
+  'about.p1': "TosTrip is a Cambodian travel-tech startup using digital technology to connect international travellers with authentic community-based tourism experiences, while creating income opportunities for local communities.",
   'about.pill1': 'Works Offline', 'about.pill3': 'Local Knowledge', 'about.pill4': 'We Are Here to Support You', 'about.cta': 'Our Full Story',
 
   'news.label': 'Stay Connected', 'news.title1': 'Join The TosTrip', 'news.title2': 'Newsletter',
@@ -42,23 +41,23 @@ en: {
   'bot.title': 'TosTrip Assistant', 'bot.sub': 'Always here to help', 'bot.lbl': 'TosTrip AI',
   'bot.ph': 'Ask anything about Cambodia…',
   'bot.q1': 'Emergency Help', 'bot.q2': 'Workshops', 'bot.q3': 'Host a Workshop', 'bot.q4': 'Contact Info', 'bot.qOud': 'Now on',
-  'bot.welcome': "👋 Hello! I'm your TosTrip assistant. I can help with:\n\n🌳 <strong>Now on</strong> — Khmer Agarwood (Oud), 10–13 Oct, free\n🛠️ <strong>Workshops</strong> — cooking, craft, culture\n🚨 <strong>Emergency info</strong> — medical, police, safety\n🤝 <strong>Hosting</strong> — share your craft with travelers\n\nHow can I help you today?",
+  'bot.welcome': "👋 Hello! I'm your TosTrip assistant. I can help with:\n\n🛠️ <strong>Workshops</strong> — cooking, craft, culture\n🚨 <strong>Emergency info</strong> — medical, police, safety\n🤝 <strong>Hosting</strong> — share your craft with travelers\n\nHow can I help you today?",
   'bot.note': '🚨 Real emergencies: call <strong>119</strong> (ambulance) or <strong>117</strong> (police)',
   'bot.r.oud': "🌳 <strong>Khmer Agarwood (Oud)</strong> — happening now!\n\n📅 10 – 13 October 2026\n🕘 9:00 AM – 10:00 PM daily\n📍 Chip Mong 271 Mega Mall, Norodom Blvd (St. 360 & 370), Phnom Penh\n🎁 Free entry — open to all\n\nSee Cambodia's treasured aromatic wood carved by hand and smell it for yourself.\n\n👉 <a href=\"workshop.html#oud-event\">Reserve a free spot</a> · <a href=\"https://maps.app.goo.gl/MyvoVsYoM7Gv87ZXA\" target=\"_blank\" rel=\"noopener\">Directions</a>",
-  'bot.r.workshops': "🛠️ Workshops are our main experience!\n\n🌳 Khmer Agarwood (Oud), Phnom Penh — free, 10–13 Oct\n🏡 Doun Kok Village — from $15\n🏺 Mordock Ceramics — from $25\n🎨 DSK Creative — from $10\n🧵 Kleng Ek — from $5\n🚤 Floating Village — from $15\n\n👉 <a href=\"workshop.html\">See all workshops</a>",
-  'bot.r.host': "🤝 Want to host a workshop?\n\nArtisans, farmers, cooks and villages can list their experience on TosTrip. Fill in the form, add photos, date and price, and pay a one-time $5 listing fee. Our team contacts you on Telegram within 48 hours.\n\n👉 <a href=\"workshop.html#host\">Apply to host</a>",
+  'bot.r.workshops': "🛠️ <strong>Workshops on TosTrip</strong>\n\n🏡 Doun Kok Village community workshop — from $15\n🏺 Mordock Ceramics, Siem Reap — from $20\n🧺 Rokhak basket weaving, Siem Reap — $25\n🍲 Village cooking class, Siem Reap — $32\n🎶 Sbek Thom shadow puppets, Siem Reap — $20\n🧵 Kleng Ek, Siem Reap — from $5\n🚤 Floating Village boat tour — from $15\n\n👉 <a href=\"workshop.html\">See all & book</a>",
+  'bot.r.host': "🤝 <strong>Host your workshop on TosTrip</strong>\n\n1. Fill in the Host with Us form (name, Telegram, workshop details)\n2. Add up to 5 photos, your date and price\n3. Pay the one-time <strong>$5</strong> listing fee by ABA / KHQR\n4. Our team reviews it and contacts you on <strong>Telegram</strong> within 48 hours\n\n👉 <a href=\"workshop.html#host\">Apply to host</a>",
   'bot.r.dounkok': "🏡 Doun Kok Village: make things alongside village families, share a home-cooked meal and take home what you made. From $15/person.\n\n👉 <a href=\"workshop.html#doun-kok-village\">See Doun Kok experiences</a>",
   'bot.r.rent': "🔒 Rent a Friend is coming soon! Tap \"Rent a Friend\" in the menu and leave your email — we'll tell you when it opens.",
   'bot.r.emergency': "🚨 <strong>Emergency numbers in Cambodia</strong>\n\n🚑 Ambulance: <a href=\"tel:119\">119</a>\n👮 Police: <a href=\"tel:117\">117</a>\n🚒 Fire: <a href=\"tel:118\">118</a>\n\n🏥 Hospitals with English-speaking staff:\n• Phnom Penh: Royal Phnom Penh Hospital, Calmette Hospital\n• Siem Reap: Royal Angkor International Hospital\n\nIf you are in danger, call now and share your location.",
   'bot.r.contact': "📞 <strong>Contact TosTrip</strong>\n\n✉️ <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>\n🌐 tostrip.co\n\nFor workshop bookings, use the Book button on any workshop and the host will get back to you.",
-  'bot.r.dest': "🗺️ Where to go:\n\n🛕 <strong>Siem Reap</strong> — Angkor temples, craft workshops, floating village\n🏙️ <strong>Phnom Penh</strong> — riverside life, markets, Doun Kok Village, agarwood workshop\n🌶️ <strong>Kampot</strong> — pepper farms, river sunsets, Bokor mountain",
-  'bot.r.pkg': "💵 Prices:\n\n• Khmer Agarwood (Oud): free\n• Most workshops: $5 – $32 per person\n• Use code <strong>TOSTRIP2026</strong> for $5 off paid workshops\n\n👉 <a href=\"workshop.html\">See prices & book</a>",
+  'bot.r.dest': "🗺️ <strong>Where to go</strong>\n\n🛕 <strong>Siem Reap</strong> — Angkor temples, craft workshops, floating village\n🏙️ <strong>Phnom Penh</strong> — riverside, markets, Doun Kok Village\n🌶️ <strong>Kampot & Kep</strong> — pepper farms, river sunsets, crab market",
+  'bot.r.pkg': "💵 <strong>Prices</strong>\n\n• Kleng Ek: from $5 · DSK Creative: from $10\n• Doun Kok Village & Floating Village: from $15\n• Pottery & ceramics: $20 – $25\n• Village cooking class: $32\n\n🏷️ Code <strong>TOSTRIP2026</strong> = $5 off any paid workshop.\n\n👉 <a href=\"workshop.html\">See prices & book</a>",
   'bot.r.siemreap': "🛕 <strong>Siem Reap tips</strong>\n\n• Start Angkor Wat at sunrise (gates open about 5 AM)\n• Wear clothes covering shoulders and knees at temples\n• Try a pottery or basket-weaving workshop in the afternoon heat\n• Evening: Apsara dance or shadow-puppet show",
   'bot.r.offline': "📶 TosTrip works offline: save maps, emergency numbers and your bookings before you go, then use them without internet.\n\n👉 <a href=\"./imgg/Offline.html\">Open Offline Mode</a>",
   'bot.r.book': "🎟️ To book: open a workshop, tap <strong>Book Now</strong> (or <strong>Reserve Free Spot</strong>), pick a day, add your name and email, and confirm. You'll get a confirmation and a referral code.\n\n👉 <a href=\"workshop.html\">Go to workshops</a>",
-  'bot.r.greet': "👋 Hi there! Ask me about workshops, the agarwood event happening now, emergencies, or where to go in Cambodia.",
+  'bot.r.greet': "👋 Hi there! Ask me about workshops, prices, emergencies, or where to go in Cambodia.",
   'bot.r.thanks': "🙏 You're welcome! Enjoy Cambodia — ask me anything else anytime.",
-  'bot.r.default': "🤔 I'm not sure about that yet. Try asking about <strong>workshops</strong>, <strong>the agarwood event</strong>, <strong>emergency</strong>, <strong>prices</strong> or <strong>Siem Reap</strong> — or email <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>."
+  'bot.r.default': "🤔 I'm not sure about that yet. Try asking about <strong>workshops</strong>, <strong>emergency</strong>, <strong>prices</strong> or <strong>Siem Reap</strong> — or email <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>."
 },
 
 /* ───────────────────────── KHMER ───────────────────────── */
@@ -72,7 +71,7 @@ km: {
   'hero.stat3n': 'អហ្វឡាញ', 'hero.stat3l': 'ប្រើបានគ្មានអ៊ីនធឺណិត',
 
   'about.h2a': 'ធ្វើដំណើរកាន់តែសុវត្ថិភាព', 'about.h2b': 'ធ្វើដំណើរកាន់តែឆ្លាតវៃ',
-  'about.p1': 'TosTrip គឺជាវេទិកាជំនួយការធ្វើដំណើរ ដែលជួយភ្ញៀវទេសចររស់នៅដូចអ្នកស្រុក។ យើងភ្ជាប់អ្នកជាមួយមគ្គុទ្ទេសក៍កម្ពុជាដែលបានផ្ទៀងផ្ទាត់ សម្រាប់បទពិសោធន៍ពិតៗ — ពីតូបម្ហូបតាមផ្លូវដែលមិនសូវមានគេស្គាល់ រហូតដល់រឿងរ៉ាវប្រាសាទបុរាណដែលមិនមាននៅក្នុងសៀវភៅណែនាំណាមួយ។',
+  'about.p1': "TosTrip គឺជាក្រុមហ៊ុនបច្ចេកវិទ្យាទេសចរណ៍ថ្មីមួយរបស់កម្ពុជា ដែលប្រើប្រាស់បច្ចេកវិទ្យាឌីជីថល ដើម្បីភ្ជាប់ភ្ញៀវទេសចរអន្តរជាតិជាមួយបទពិសោធន៍ទេសចរណ៍សហគមន៍ពិតៗ ព្រមទាំងបង្កើតឱកាសរកចំណូលសម្រាប់សហគមន៍មូលដ្ឋាន។",
   'about.pill1': 'ប្រើបានគ្មានអ៊ីនធឺណិត', 'about.pill3': 'ចំណេះដឹងក្នុងស្រុក', 'about.pill4': 'យើងនៅទីនេះដើម្បីជួយអ្នក', 'about.cta': 'រឿងរ៉ាវពេញលេញរបស់យើង',
 
   'news.label': 'រក្សាទំនាក់ទំនង', 'news.title1': 'ចូលរួមព្រឹត្តិប័ត្រ', 'news.title2': 'TosTrip',
@@ -99,23 +98,23 @@ km: {
   'bot.title': 'ជំនួយការ TosTrip', 'bot.sub': 'តែងតែនៅទីនេះដើម្បីជួយ', 'bot.lbl': 'TosTrip AI',
   'bot.ph': 'សួរអ្វីក៏បានអំពីកម្ពុជា…',
   'bot.q1': 'ជំនួយបន្ទាន់', 'bot.q2': 'សិក្ខាសាលា', 'bot.q3': 'ក្លាយជាម្ចាស់ផ្ទះ', 'bot.q4': 'ព័ត៌មានទំនាក់ទំនង', 'bot.qOud': 'កំពុងប្រព្រឹត្ត',
-  'bot.welcome': '👋 សួស្តី! ខ្ញុំជាជំនួយការ TosTrip។ ខ្ញុំអាចជួយអ្នកអំពី៖\n\n🌳 <strong>កំពុងប្រព្រឹត្ត</strong> — ខ្លឹមចន្ទន៍ខ្មែរ ១០–១៣ តុលា ឥតគិតថ្លៃ\n🛠️ <strong>សិក្ខាសាលា</strong> — ធ្វើម្ហូប សិប្បកម្ម វប្បធម៌\n🚨 <strong>ព័ត៌មានបន្ទាន់</strong> — វេជ្ជសាស្ត្រ ប៉ូលិស សុវត្ថិភាព\n🤝 <strong>ក្លាយជាម្ចាស់ផ្ទះ</strong> — ចែករំលែកជំនាញរបស់អ្នក\n\nតើខ្ញុំអាចជួយអ្វីបានខ្លះថ្ងៃនេះ?',
+  'bot.welcome': "👋 សួស្តី! ខ្ញុំជាជំនួយការ TosTrip។ ខ្ញុំអាចជួយអ្នកអំពី៖\n\n🛠️ <strong>សិក្ខាសាលា</strong> — ធ្វើម្ហូប សិប្បកម្ម វប្បធម៌\n🚨 <strong>ព័ត៌មានបន្ទាន់</strong> — វេជ្ជសាស្ត្រ ប៉ូលិស សុវត្ថិភាព\n🤝 <strong>ក្លាយជាម្ចាស់ផ្ទះ</strong> — ចែករំលែកជំនាញរបស់អ្នក\n\nតើខ្ញុំអាចជួយអ្វីបានខ្លះថ្ងៃនេះ?",
   'bot.note': '🚨 ករណីបន្ទាន់៖ ទូរស័ព្ទ <strong>119</strong> (រថយន្តសង្គ្រោះ) ឬ <strong>117</strong> (ប៉ូលិស)',
   'bot.r.oud': '🌳 <strong>ខ្លឹមចន្ទន៍ខ្មែរ (Oud)</strong> — កំពុងប្រព្រឹត្ត!\n\n📅 ១០ – ១៣ តុលា ២០២៦\n🕘 ម៉ោង ៩:០០ ព្រឹក – ១០:០០ យប់ រៀងរាល់ថ្ងៃ\n📍 ផ្សារទំនើបជីបម៉ុង 271 មហាវិថីព្រះនរោត្តម (ផ្លូវ ៣៦០ និង ៣៧០) ភ្នំពេញ\n🎁 ចូលដោយឥតគិតថ្លៃ — សម្រាប់គ្រប់គ្នា\n\nមកមើលការឆ្លាក់ខ្លឹមចន្ទន៍ដោយដៃ និងហិតក្លិនក្រអូបផ្ទាល់។\n\n👉 <a href="workshop.html#oud-event">កក់កន្លែងឥតគិតថ្លៃ</a> · <a href="https://maps.app.goo.gl/MyvoVsYoM7Gv87ZXA" target="_blank" rel="noopener">ផែនទី</a>',
-  'bot.r.workshops': '🛠️ សិក្ខាសាលាគឺជាបទពិសោធន៍សំខាន់របស់យើង!\n\n🌳 ខ្លឹមចន្ទន៍ខ្មែរ ភ្នំពេញ — ឥតគិតថ្លៃ ១០–១៣ តុលា\n🏡 ភូមិដូនកោះ — ចាប់ពី $15\n🏺 Mordock Ceramics — ចាប់ពី $25\n🎨 DSK Creative — ចាប់ពី $10\n🧵 ក្លឹងឯក — ចាប់ពី $5\n🚤 ភូមិបណ្តែតទឹក — ចាប់ពី $15\n\n👉 <a href="workshop.html">មើលសិក្ខាសាលាទាំងអស់</a>',
-  'bot.r.host': '🤝 ចង់ក្លាយជាម្ចាស់សិក្ខាសាលាមែនទេ?\n\nសិប្បករ កសិករ ចុងភៅ និងភូមិនានា អាចដាក់បទពិសោធន៍របស់ខ្លួនលើ TosTrip។ បំពេញទម្រង់ បន្ថែមរូបថត កាលបរិច្ឆេទ និងតម្លៃ ហើយបង់ថ្លៃចុះបញ្ជី $5 តែម្តង។ ក្រុមការងារយើងនឹងទាក់ទងអ្នកតាម Telegram ក្នុងរយៈពេល ៤៨ ម៉ោង។\n\n👉 <a href="workshop.html#host">ដាក់ពាក្យ</a>',
+  'bot.r.workshops': "🛠️ <strong>សិក្ខាសាលានៅលើ TosTrip</strong>\n\n🏡 សិក្ខាសាលាសហគមន៍ភូមិដូនកោះ — ចាប់ពី $15\n🏺 Mordock Ceramics សៀមរាប — ចាប់ពី $20\n🧺 ត្បាញកន្ត្រក Rokhak សៀមរាប — $25\n🍲 ថ្នាក់ធ្វើម្ហូបក្នុងភូមិ សៀមរាប — $32\n🎶 ល្ខោនស្បែកធំ សៀមរាប — $20\n🧵 ក្លឹងឯក សៀមរាប — ចាប់ពី $5\n🚤 ជិះទូកទស្សនាភូមិបណ្តែតទឹក — ចាប់ពី $15\n\n👉 <a href=\"workshop.html\">មើលទាំងអស់ និងកក់</a>",
+  'bot.r.host': "🤝 <strong>ដាក់សិក្ខាសាលារបស់អ្នកលើ TosTrip</strong>\n\n១. បំពេញទម្រង់ «ចូលរួមជាម្ចាស់ផ្ទះ» (ឈ្មោះ Telegram ព័ត៌មានសិក្ខាសាលា)\n២. បន្ថែមរូបថតរហូតដល់ ៥ សន្លឹក កាលបរិច្ឆេទ និងតម្លៃ\n៣. បង់ថ្លៃចុះបញ្ជី <strong>$5</strong> តែម្តង តាម ABA / KHQR\n៤. ក្រុមការងារយើងពិនិត្យ ហើយទាក់ទងអ្នកតាម <strong>Telegram</strong> ក្នុងរយៈពេល ៤៨ ម៉ោង\n\n👉 <a href=\"workshop.html#host\">ដាក់ពាក្យ</a>",
   'bot.r.dounkok': '🏡 ភូមិដូនកោះ៖ ធ្វើរបស់របរជាមួយគ្រួសារក្នុងភូមិ ទទួលទានអាហារធ្វើនៅផ្ទះជាមួយគ្នា ហើយយករបស់ដែលអ្នកធ្វើទៅផ្ទះវិញ។ ចាប់ពី $15/នាក់។\n\n👉 <a href="workshop.html#doun-kok-village">មើលបទពិសោធន៍ភូមិដូនកោះ</a>',
   'bot.r.rent': '🔒 «ជួលមិត្តភក្តិ» នឹងមកដល់ឆាប់ៗនេះ! ចុច «ជួលមិត្តភក្តិ» នៅក្នុងម៉ឺនុយ ហើយទុកអ៊ីមែលរបស់អ្នក — យើងនឹងប្រាប់អ្នកពេលវាបើក។',
   'bot.r.emergency': '🚨 <strong>លេខទូរស័ព្ទបន្ទាន់នៅកម្ពុជា</strong>\n\n🚑 រថយន្តសង្គ្រោះ៖ <a href="tel:119">119</a>\n👮 ប៉ូលិស៖ <a href="tel:117">117</a>\n🚒 អគ្គិភ័យ៖ <a href="tel:118">118</a>\n\n🏥 មន្ទីរពេទ្យ៖\n• ភ្នំពេញ៖ មន្ទីរពេទ្យរ៉ូយ៉ាល់ភ្នំពេញ មន្ទីរពេទ្យកាល់ម៉ែត\n• សៀមរាប៖ មន្ទីរពេទ្យអន្តរជាតិរ៉ូយ៉ាល់អង្គរ\n\nប្រសិនបើអ្នកមានគ្រោះថ្នាក់ សូមទូរស័ព្ទភ្លាមៗ ហើយប្រាប់ទីតាំងរបស់អ្នក។',
   'bot.r.contact': '📞 <strong>ទាក់ទង TosTrip</strong>\n\n✉️ <a href="mailto:info@tostrip.com">info@tostrip.com</a>\n🌐 tostrip.co\n\nសម្រាប់ការកក់សិក្ខាសាលា សូមប្រើប៊ូតុង «កក់» នៅលើសិក្ខាសាលានីមួយៗ ហើយម្ចាស់ផ្ទះនឹងឆ្លើយតបអ្នក។',
-  'bot.r.dest': '🗺️ កន្លែងគួរទៅ៖\n\n🛕 <strong>សៀមរាប</strong> — ប្រាសាទអង្គរ សិក្ខាសាលាសិប្បកម្ម ភូមិបណ្តែតទឹក\n🏙️ <strong>ភ្នំពេញ</strong> — ជីវិតតាមមាត់ទន្លេ ផ្សារ ភូមិដូនកោះ សិក្ខាសាលាខ្លឹមចន្ទន៍\n🌶️ <strong>កំពត</strong> — ចម្ការម្រេច ថ្ងៃលិចតាមដងទន្លេ ភ្នំបូកគោ',
-  'bot.r.pkg': '💵 តម្លៃ៖\n\n• ខ្លឹមចន្ទន៍ខ្មែរ៖ ឥតគិតថ្លៃ\n• សិក្ខាសាលាភាគច្រើន៖ $5 – $32 ក្នុងម្នាក់\n• ប្រើកូដ <strong>TOSTRIP2026</strong> ដើម្បីបញ្ចុះ $5 លើសិក្ខាសាលាដែលបង់ប្រាក់\n\n👉 <a href="workshop.html">មើលតម្លៃ និងកក់</a>',
+  'bot.r.dest': "🗺️ <strong>កន្លែងគួរទៅ</strong>\n\n🛕 <strong>សៀមរាប</strong> — ប្រាសាទអង្គរ សិក្ខាសាលាសិប្បកម្ម ភូមិបណ្តែតទឹក\n🏙️ <strong>ភ្នំពេញ</strong> — មាត់ទន្លេ ផ្សារ ភូមិដូនកោះ\n🌶️ <strong>កំពត និងកែប</strong> — ចម្ការម្រេច ថ្ងៃលិចតាមដងទន្លេ ផ្សារក្តាម",
+  'bot.r.pkg': "💵 <strong>តម្លៃ</strong>\n\n• ក្លឹងឯក៖ ចាប់ពី $5 · DSK Creative៖ ចាប់ពី $10\n• ភូមិដូនកោះ និងភូមិបណ្តែតទឹក៖ ចាប់ពី $15\n• ស្មូនភាជន៍ និងសេរ៉ាមិច៖ $20 – $25\n• ថ្នាក់ធ្វើម្ហូបក្នុងភូមិ៖ $32\n\n🏷️ កូដ <strong>TOSTRIP2026</strong> បញ្ចុះ $5 លើសិក្ខាសាលាដែលបង់ប្រាក់។\n\n👉 <a href=\"workshop.html\">មើលតម្លៃ និងកក់</a>",
   'bot.r.siemreap': '🛕 <strong>គន្លឹះនៅសៀមរាប</strong>\n\n• ទៅមើលអង្គរវត្តពេលថ្ងៃរះ (ច្រកចូលបើកប្រហែលម៉ោង ៥ ព្រឹក)\n• ស្លៀកពាក់គ្របស្មា និងជង្គង់ នៅពេលចូលប្រាសាទ\n• ចូលរួមសិក្ខាសាលាធ្វើក្អម ឬត្បាញកន្ត្រកពេលរសៀលក្តៅ\n• ពេលល្ងាច៖ របាំអប្សរា ឬល្ខោនស្បែក',
   'bot.r.offline': '📶 TosTrip ប្រើបានគ្មានអ៊ីនធឺណិត៖ រក្សាទុកផែនទី លេខបន្ទាន់ និងការកក់របស់អ្នកមុនចេញដំណើរ រួចប្រើវាដោយគ្មានអ៊ីនធឺណិត។\n\n👉 <a href="./imgg/Offline.html">បើករបៀបអហ្វឡាញ</a>',
   'bot.r.book': '🎟️ របៀបកក់៖ បើកសិក្ខាសាលា ចុច <strong>កក់ឥឡូវ</strong> (ឬ <strong>កក់កន្លែងឥតគិតថ្លៃ</strong>) ជ្រើសរើសថ្ងៃ បញ្ចូលឈ្មោះ និងអ៊ីមែល រួចបញ្ជាក់។ អ្នកនឹងទទួលបានការបញ្ជាក់ និងកូដណែនាំមិត្ត។\n\n👉 <a href="workshop.html">ទៅកាន់សិក្ខាសាលា</a>',
-  'bot.r.greet': '👋 សួស្តី! សួរខ្ញុំអំពីសិក្ខាសាលា ព្រឹត្តិការណ៍ខ្លឹមចន្ទន៍ដែលកំពុងប្រព្រឹត្ត ករណីបន្ទាន់ ឬកន្លែងគួរទៅនៅកម្ពុជា។',
+  'bot.r.greet': "👋 សួស្តី! សួរខ្ញុំអំពីសិក្ខាសាលា តម្លៃ ករណីបន្ទាន់ ឬកន្លែងគួរទៅនៅកម្ពុជា។",
   'bot.r.thanks': '🙏 មិនអីទេ! សូមរីករាយនឹងកម្ពុជា — សួរខ្ញុំបានគ្រប់ពេល។',
-  'bot.r.default': '🤔 ខ្ញុំមិនទាន់ច្បាស់អំពីរឿងនេះនៅឡើយទេ។ សាកសួរអំពី <strong>សិក្ខាសាលា</strong> <strong>ខ្លឹមចន្ទន៍</strong> <strong>បន្ទាន់</strong> <strong>តម្លៃ</strong> ឬ <strong>សៀមរាប</strong> — ឬផ្ញើអ៊ីមែលមក <a href="mailto:info@tostrip.com">info@tostrip.com</a>។'
+  'bot.r.default': "🤔 ខ្ញុំមិនទាន់ច្បាស់អំពីរឿងនេះនៅឡើយទេ។ សាកសួរអំពី <strong>សិក្ខាសាលា</strong> <strong>បន្ទាន់</strong> <strong>តម្លៃ</strong> ឬ <strong>សៀមរាប</strong> — ឬផ្ញើអ៊ីមែលមក <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>។"
 },
 
 /* ───────────────────────── CHINESE (Simplified) ───────────────────────── */
@@ -129,7 +128,7 @@ zh: {
   'hero.stat3n': '离线', 'hero.stat3l': '可用',
 
   'about.h2a': '旅行更安全，', 'about.h2b': '旅行更聪明',
-  'about.p1': 'TosTrip 是一个旅行助手平台，帮助旅行者像当地人一样生活。我们为您连接经过认证的柬埔寨向导，带来真实体验——从隐秘的街头小吃摊到从未写进任何旅游指南的古寺故事。',
+  'about.p1': "TosTrip 是一家柬埔寨旅游科技初创公司，利用数字技术将国际旅行者与真实的社区旅游体验连接起来，同时为当地社区创造收入机会。",
   'about.pill1': '离线可用', 'about.pill3': '本地知识', 'about.pill4': '我们随时为您提供支持', 'about.cta': '我们的故事',
 
   'news.label': '保持联系', 'news.title1': '订阅 TosTrip', 'news.title2': '电子报',
@@ -156,23 +155,23 @@ zh: {
   'bot.title': 'TosTrip 助手', 'bot.sub': '随时为您服务', 'bot.lbl': 'TosTrip AI',
   'bot.ph': '关于柬埔寨，随便问…',
   'bot.q1': '紧急求助', 'bot.q2': '工作坊', 'bot.q3': '成为主办方', 'bot.q4': '联系方式', 'bot.qOud': '正在进行',
-  'bot.welcome': '👋 您好！我是 TosTrip 助手，可以帮您了解：\n\n🌳 <strong>正在进行</strong> — 高棉沉香，10月10–13日，免费\n🛠️ <strong>工作坊</strong> — 烹饪、手工艺、文化\n🚨 <strong>紧急信息</strong> — 医疗、警察、安全\n🤝 <strong>成为主办方</strong> — 与旅行者分享您的手艺\n\n今天需要什么帮助？',
+  'bot.welcome': "👋 您好！我是 TosTrip 助手，可以帮您了解：\n\n🛠️ <strong>工作坊</strong> — 烹饪、手工艺、文化\n🚨 <strong>紧急信息</strong> — 医疗、警察、安全\n🤝 <strong>成为主办方</strong> — 与旅行者分享您的手艺\n\n今天需要什么帮助？",
   'bot.note': '🚨 紧急情况：拨打 <strong>119</strong>（救护车）或 <strong>117</strong>（警察）',
   'bot.r.oud': '🌳 <strong>高棉沉香（Oud）</strong> — 正在进行！\n\n📅 2026年10月10日 – 13日\n🕘 每天上午 9:00 – 晚上 10:00\n📍 金边 Chip Mong 271 购物中心，诺罗敦大道（360 与 370 街交界）\n🎁 免费入场，欢迎所有人\n\n现场观看手工雕刻柬埔寨珍贵的沉香木，亲自闻一闻它的香气。\n\n👉 <a href="workshop.html#oud-event">免费预约</a> · <a href="https://maps.app.goo.gl/MyvoVsYoM7Gv87ZXA" target="_blank" rel="noopener">导航</a>',
-  'bot.r.workshops': '🛠️ 工作坊是我们的主要体验！\n\n🌳 高棉沉香，金边 — 免费，10月10–13日\n🏡 Doun Kok 村 — $15 起\n🏺 Mordock 陶艺 — $25 起\n🎨 DSK 创意 — $10 起\n🧵 Kleng Ek — $5 起\n🚤 水上村庄 — $15 起\n\n👉 <a href="workshop.html">查看全部工作坊</a>',
-  'bot.r.host': '🤝 想举办工作坊吗？\n\n手工艺人、农民、厨师和村庄都可以在 TosTrip 上发布体验。填写表格，添加照片、日期和价格，并支付一次性 $5 上架费。我们的团队会在 48 小时内通过 Telegram 联系您。\n\n👉 <a href="workshop.html#host">申请成为主办方</a>',
+  'bot.r.workshops': "🛠️ <strong>TosTrip 工作坊</strong>\n\n🏡 Doun Kok 村社区工作坊 — $15 起\n🏺 Mordock 陶艺，暹粒 — $20 起\n🧺 Rokhak 竹篮编织，暹粒 — $25\n🍲 乡村烹饪课，暹粒 — $32\n🎶 大皮影戏（Sbek Thom），暹粒 — $20\n🧵 Kleng Ek，暹粒 — $5 起\n🚤 水上村庄游船 — $15 起\n\n👉 <a href=\"workshop.html\">查看全部并预订</a>",
+  'bot.r.host': "🤝 <strong>在 TosTrip 上发布您的工作坊</strong>\n\n1. 填写「成为主办方」表格（姓名、Telegram、工作坊详情）\n2. 添加最多 5 张照片、日期和价格\n3. 通过 ABA / KHQR 支付一次性 <strong>$5</strong> 上架费\n4. 我们的团队审核后会在 48 小时内通过 <strong>Telegram</strong> 联系您\n\n👉 <a href=\"workshop.html#host\">申请成为主办方</a>",
   'bot.r.dounkok': '🏡 Doun Kok 村：与村民家庭一起动手制作，分享家常饭菜，并把自己的作品带回家。每人 $15 起。\n\n👉 <a href="workshop.html#doun-kok-village">查看 Doun Kok 体验</a>',
   'bot.r.rent': '🔒 「租个朋友」即将上线！点击菜单中的「租个朋友」并留下邮箱，开放时我们会通知您。',
   'bot.r.emergency': '🚨 <strong>柬埔寨紧急电话</strong>\n\n🚑 救护车：<a href="tel:119">119</a>\n👮 警察：<a href="tel:117">117</a>\n🚒 火警：<a href="tel:118">118</a>\n\n🏥 医院：\n• 金边：Royal Phnom Penh Hospital、Calmette 医院\n• 暹粒：Royal Angkor International Hospital\n\n如遇危险，请立即拨打并告知您的位置。',
   'bot.r.contact': '📞 <strong>联系 TosTrip</strong>\n\n✉️ <a href="mailto:info@tostrip.com">info@tostrip.com</a>\n🌐 tostrip.co\n\n预订工作坊请点击工作坊上的「预订」按钮，主办方会与您联系。',
-  'bot.r.dest': '🗺️ 推荐去处：\n\n🛕 <strong>暹粒</strong> — 吴哥寺庙、手工艺工作坊、水上村庄\n🏙️ <strong>金边</strong> — 河畔生活、市场、Doun Kok 村、沉香工作坊\n🌶️ <strong>贡布</strong> — 胡椒园、河边日落、波哥山',
-  'bot.r.pkg': '💵 价格：\n\n• 高棉沉香：免费\n• 大多数工作坊：每人 $5 – $32\n• 使用优惠码 <strong>TOSTRIP2026</strong>，付费工作坊立减 $5\n\n👉 <a href="workshop.html">查看价格并预订</a>',
+  'bot.r.dest': "🗺️ <strong>推荐去处</strong>\n\n🛕 <strong>暹粒</strong> — 吴哥寺庙、手工艺工作坊、水上村庄\n🏙️ <strong>金边</strong> — 河畔、市场、Doun Kok 村\n🌶️ <strong>贡布和白马</strong> — 胡椒园、河边日落、螃蟹市场",
+  'bot.r.pkg': "💵 <strong>价格</strong>\n\n• Kleng Ek：$5 起 · DSK 创意：$10 起\n• Doun Kok 村和水上村庄：$15 起\n• 陶艺：$20 – $25\n• 乡村烹饪课：$32\n\n🏷️ 优惠码 <strong>TOSTRIP2026</strong>：付费工作坊立减 $5。\n\n👉 <a href=\"workshop.html\">查看价格并预订</a>",
   'bot.r.siemreap': '🛕 <strong>暹粒小贴士</strong>\n\n• 日出时游览吴哥窟（大约早上 5 点开门）\n• 参观寺庙请穿遮住肩膀和膝盖的衣服\n• 午后炎热时可以参加陶艺或编织工作坊\n• 晚上：观看仙女舞或皮影戏',
   'bot.r.offline': '📶 TosTrip 支持离线使用：出发前保存地图、紧急电话和预订信息，无网络时也能使用。\n\n👉 <a href="./imgg/Offline.html">打开离线模式</a>',
   'bot.r.book': '🎟️ 预订方法：打开工作坊，点击<strong>立即预订</strong>（或<strong>免费预约</strong>），选择日期，填写姓名和邮箱后确认。您会收到确认信息和推荐码。\n\n👉 <a href="workshop.html">前往工作坊</a>',
-  'bot.r.greet': '👋 您好！可以问我工作坊、正在进行的沉香活动、紧急求助，或柬埔寨哪里好玩。',
+  'bot.r.greet': "👋 您好！可以问我工作坊、价格、紧急求助，或柬埔寨哪里好玩。",
   'bot.r.thanks': '🙏 不客气！祝您在柬埔寨玩得开心，有问题随时问我。',
-  'bot.r.default': '🤔 这个问题我还不太清楚。试试问<strong>工作坊</strong>、<strong>沉香活动</strong>、<strong>紧急</strong>、<strong>价格</strong>或<strong>暹粒</strong>——或发邮件至 <a href="mailto:info@tostrip.com">info@tostrip.com</a>。'
+  'bot.r.default': "🤔 这个问题我还不太清楚。试试问<strong>工作坊</strong>、<strong>紧急</strong>、<strong>价格</strong>或<strong>暹粒</strong>——或发邮件至 <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>。"
 },
 
 /* ───────────────────────── FRENCH ───────────────────────── */
@@ -186,7 +185,7 @@ fr: {
   'hero.stat3n': 'Hors ligne', 'hero.stat3l': 'Accès',
 
   'about.h2a': 'Voyagez plus sûr,', 'about.h2b': 'voyagez plus malin',
-  'about.p1': "TosTrip est une plateforme d'assistance au voyage qui aide les voyageurs à vivre comme des locaux. Nous vous mettons en relation avec des guides cambodgiens vérifiés pour des expériences authentiques — des petits stands de rue cachés aux histoires de temples anciens absentes de tous les guides.",
+  'about.p1': "TosTrip est une start-up cambodgienne de technologie du voyage qui utilise le numérique pour mettre les voyageurs internationaux en relation avec des expériences authentiques de tourisme communautaire, tout en créant des revenus pour les communautés locales.",
   'about.pill1': 'Fonctionne hors ligne', 'about.pill3': 'Connaissances locales', 'about.pill4': 'Nous sommes là pour vous aider', 'about.cta': 'Notre histoire',
 
   'news.label': 'Restez connecté', 'news.title1': 'Abonnez-vous à la', 'news.title2': 'newsletter TosTrip',
@@ -213,23 +212,23 @@ fr: {
   'bot.title': 'Assistant TosTrip', 'bot.sub': 'Toujours là pour vous aider', 'bot.lbl': 'TosTrip AI',
   'bot.ph': 'Posez une question sur le Cambodge…',
   'bot.q1': "Aide d'urgence", 'bot.q2': 'Ateliers', 'bot.q3': 'Devenir hôte', 'bot.q4': 'Contact', 'bot.qOud': 'En ce moment',
-  'bot.welcome': "👋 Bonjour ! Je suis l'assistant TosTrip. Je peux vous aider pour :\n\n🌳 <strong>En ce moment</strong> — Bois d’agar khmer (Oud), 10–13 oct., gratuit\n🛠️ <strong>Ateliers</strong> — cuisine, artisanat, culture\n🚨 <strong>Urgences</strong> — santé, police, sécurité\n🤝 <strong>Devenir hôte</strong> — partagez votre savoir-faire\n\nComment puis-je vous aider aujourd'hui ?",
+  'bot.welcome': "👋 Bonjour ! Je suis l'assistant TosTrip. Je peux vous aider pour :\n\n🛠️ <strong>Ateliers</strong> — cuisine, artisanat, culture\n🚨 <strong>Urgences</strong> — santé, police, sécurité\n🤝 <strong>Devenir hôte</strong> — partagez votre savoir-faire\n\nComment puis-je vous aider aujourd'hui ?",
   'bot.note': '🚨 Urgence réelle : appelez le <strong>119</strong> (ambulance) ou le <strong>117</strong> (police)',
   'bot.r.oud': "🌳 <strong>Bois d’agar khmer (Oud)</strong> — en ce moment !\n\n📅 10 – 13 octobre 2026\n🕘 Tous les jours de 9 h à 22 h\n📍 Chip Mong 271 Mega Mall, bd Norodom (rues 360 et 370), Phnom Penh\n🎁 Entrée gratuite — ouvert à tous\n\nDécouvrez ce bois aromatique précieux du Cambodge sculpté à la main et sentez son parfum.\n\n👉 <a href=\"workshop.html#oud-event\">Réserver gratuitement</a> · <a href=\"https://maps.app.goo.gl/MyvoVsYoM7Gv87ZXA\" target=\"_blank\" rel=\"noopener\">Itinéraire</a>",
-  'bot.r.workshops': "🛠️ Les ateliers sont notre expérience phare !\n\n🌳 Bois d’agar khmer, Phnom Penh — gratuit, 10–13 oct.\n🏡 Village de Doun Kok — dès 15 $\n🏺 Mordock Ceramics — dès 25 $\n🎨 DSK Creative — dès 10 $\n🧵 Kleng Ek — dès 5 $\n🚤 Village flottant — dès 15 $\n\n👉 <a href=\"workshop.html\">Voir tous les ateliers</a>",
-  'bot.r.host': "🤝 Envie d'organiser un atelier ?\n\nArtisans, agriculteurs, cuisiniers et villages peuvent publier leur expérience sur TosTrip. Remplissez le formulaire, ajoutez photos, date et prix, et payez 5 $ de frais d'inscription unique. Notre équipe vous contacte sur Telegram sous 48 h.\n\n👉 <a href=\"workshop.html#host\">Devenir hôte</a>",
+  'bot.r.workshops': "🛠️ <strong>Les ateliers TosTrip</strong>\n\n🏡 Atelier communautaire au village de Doun Kok — dès 15 $\n🏺 Mordock Ceramics, Siem Reap — dès 20 $\n🧺 Vannerie Rokhak, Siem Reap — 25 $\n🍲 Cours de cuisine au village, Siem Reap — 32 $\n🎶 Théâtre d'ombres Sbek Thom, Siem Reap — 20 $\n🧵 Kleng Ek, Siem Reap — dès 5 $\n🚤 Tour en bateau au village flottant — dès 15 $\n\n👉 <a href=\"workshop.html\">Voir tout et réserver</a>",
+  'bot.r.host': "🤝 <strong>Proposez votre atelier sur TosTrip</strong>\n\n1. Remplissez le formulaire « Devenir hôte » (nom, Telegram, détails de l'atelier)\n2. Ajoutez jusqu'à 5 photos, la date et le prix\n3. Payez les frais d'inscription uniques de <strong>5 $</strong> par ABA / KHQR\n4. Notre équipe vérifie et vous contacte sur <strong>Telegram</strong> sous 48 h\n\n👉 <a href=\"workshop.html#host\">Devenir hôte</a>",
   'bot.r.dounkok': "🏡 Village de Doun Kok : créez aux côtés des familles du village, partagez un repas fait maison et repartez avec votre création. Dès 15 $/personne.\n\n👉 <a href=\"workshop.html#doun-kok-village\">Voir les expériences de Doun Kok</a>",
   'bot.r.rent': "🔒 « Louer un ami » arrive bientôt ! Touchez « Louer un ami » dans le menu et laissez votre e-mail — nous vous préviendrons à l'ouverture.",
   'bot.r.emergency': "🚨 <strong>Numéros d'urgence au Cambodge</strong>\n\n🚑 Ambulance : <a href=\"tel:119\">119</a>\n👮 Police : <a href=\"tel:117\">117</a>\n🚒 Pompiers : <a href=\"tel:118\">118</a>\n\n🏥 Hôpitaux :\n• Phnom Penh : Royal Phnom Penh Hospital, Hôpital Calmette\n• Siem Reap : Royal Angkor International Hospital\n\nEn cas de danger, appelez immédiatement et indiquez votre position.",
   'bot.r.contact': "📞 <strong>Contacter TosTrip</strong>\n\n✉️ <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>\n🌐 tostrip.co\n\nPour réserver un atelier, utilisez le bouton Réserver de l'atelier : l'hôte vous répondra.",
-  'bot.r.dest': "🗺️ Où aller :\n\n🛕 <strong>Siem Reap</strong> — temples d'Angkor, ateliers d'artisanat, village flottant\n🏙️ <strong>Phnom Penh</strong> — vie au bord du fleuve, marchés, village de Doun Kok, atelier bois d’agar\n🌶️ <strong>Kampot</strong> — plantations de poivre, couchers de soleil sur la rivière, mont Bokor",
-  'bot.r.pkg': "💵 Prix :\n\n• Bois d’agar khmer (Oud) : gratuit\n• La plupart des ateliers : 5 $ – 32 $ par personne\n• Code <strong>TOSTRIP2026</strong> : 5 $ de réduction sur les ateliers payants\n\n👉 <a href=\"workshop.html\">Voir les prix et réserver</a>",
+  'bot.r.dest': "🗺️ <strong>Où aller</strong>\n\n🛕 <strong>Siem Reap</strong> — temples d'Angkor, ateliers d'artisanat, village flottant\n🏙️ <strong>Phnom Penh</strong> — bords du fleuve, marchés, village de Doun Kok\n🌶️ <strong>Kampot et Kep</strong> — plantations de poivre, couchers de soleil, marché aux crabes",
+  'bot.r.pkg': "💵 <strong>Prix</strong>\n\n• Kleng Ek : dès 5 $ · DSK Creative : dès 10 $\n• Villages de Doun Kok et flottant : dès 15 $\n• Poterie et céramique : 20 $ – 25 $\n• Cours de cuisine au village : 32 $\n\n🏷️ Code <strong>TOSTRIP2026</strong> : 5 $ de réduction sur les ateliers payants.\n\n👉 <a href=\"workshop.html\">Voir les prix et réserver</a>",
   'bot.r.siemreap': "🛕 <strong>Conseils pour Siem Reap</strong>\n\n• Visitez Angkor Vat au lever du soleil (ouverture vers 5 h)\n• Couvrez épaules et genoux dans les temples\n• L'après-midi, quand il fait chaud : atelier poterie ou vannerie\n• Le soir : danse Apsara ou théâtre d'ombres",
   'bot.r.offline': "📶 TosTrip fonctionne hors ligne : enregistrez cartes, numéros d'urgence et réservations avant de partir, puis utilisez-les sans internet.\n\n👉 <a href=\"./imgg/Offline.html\">Ouvrir le mode hors ligne</a>",
   'bot.r.book': "🎟️ Pour réserver : ouvrez un atelier, touchez <strong>Réserver</strong> (ou <strong>Réserver gratuitement</strong>), choisissez un jour, indiquez nom et e-mail, puis confirmez. Vous recevrez une confirmation et un code de parrainage.\n\n👉 <a href=\"workshop.html\">Voir les ateliers</a>",
-  'bot.r.greet': "👋 Bonjour ! Demandez-moi les ateliers, l'événement bois d’agar en cours, les urgences ou où aller au Cambodge.",
+  'bot.r.greet': "👋 Bonjour ! Demandez-moi les ateliers, les prix, les urgences ou où aller au Cambodge.",
   'bot.r.thanks': "🙏 Avec plaisir ! Profitez bien du Cambodge — posez-moi d'autres questions quand vous voulez.",
-  'bot.r.default': "🤔 Je ne suis pas encore sûr. Essayez de demander les <strong>ateliers</strong>, <strong>l'événement bois d’agar</strong>, <strong>urgence</strong>, <strong>prix</strong> ou <strong>Siem Reap</strong> — ou écrivez à <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>."
+  'bot.r.default': "🤔 Je ne suis pas encore sûr. Essayez de demander les <strong>ateliers</strong>, <strong>urgence</strong>, <strong>prix</strong> ou <strong>Siem Reap</strong> — ou écrivez à <a href=\"mailto:info@tostrip.com\">info@tostrip.com</a>."
 }
 };
 
